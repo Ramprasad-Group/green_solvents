@@ -1,4 +1,4 @@
-Classification,Solvents,CAS Number,SMILES,Health score,Safety score,Environment score,Waste Disposal score,G score
+Classification,Solvents,CAS Number,SMILES,Health score,Safety score,Environment score,Waste Disposal score,G-score
 Other,Water,7732-18-5,O,9.486832981,8.94427191,8.94427191,3.722419436,7.290530601
 Other,Lactic acid,50-21-5,CC(C(=O)O)O,6,8.94427191,7.348469228,5.477225575,6.817316199
 Other,Propionic aciid,79-09-4,CCC(=O)O,7,7.348469228,6.32455532,5.264296052,6.43304079
