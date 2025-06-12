@@ -1,0 +1,302 @@
+Solvent,SMILES,CAS,G-score prediction,G-score prediction uncertainty,RED,Source
+Ethylene Glycol Monomethyl Ether,COCCO,109-86-4,5.472556166,0.745464555,0.0,high-fidelity RED
+2-Methylalanine,CC(C)(N)C(=O)O,62-57-7,5.701220688,1.018774069,0.22,low-fidelity RED
+"2,2-Dimethyl-1,5-Pentanediol",CC(C)(CO)CCCO,3121-82-2,7.185381742,1.11987846,0.3,low-fidelity RED
+1-O-Octyl- -D-Glucopyranoside,CCCCCCCCO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,29836-26-8,6.987751828,1.623158894,0.32,low-fidelity RED
+"Ethanol, 2-(Ethylamino)-",CCNCCO,110-73-6,6.635123472,1.134580746,0.32,low-fidelity RED
+"1,9-Nonanediol",OCCCCCCCCCO,3937-56-2,7.508055737,1.055953947,0.34,high-fidelity RED
+2-Amino-2-Methyl-1-Propanol,CC(C)(N)CO,124-68-5,6.02629576,1.018944712,0.35,low-fidelity RED
+Dimethyl Ethanolamine,CN(C)CCO,108-01-0,6.303016802,0.983169795,0.36,high-fidelity RED
+Ethylene Glycol Monoethyl Ether,CCOCCO,110-80-5,6.715945486,0.919563803,0.36,high-fidelity RED
+2-Aminobutanoic Acid,CCC(N)C(=O)O,80-60-4,6.611263244,1.162681895,0.36,low-fidelity RED
+"3,3-Dimethyl-1,5-Pentanediol",CC(C)(CCO)CCO,53120-74-4,6.81141835,1.060829925,0.36,low-fidelity RED
+"3,4-Hexanediol",CCC(O)C(O)CC,922-17-8,6.548410619,0.945319067,0.37,low-fidelity RED
+Dipropylene Glycol,CC(O)COCC(C)O,25265-71-8,7.029511672,1.014772314,0.37,low-fidelity RED
+Vinyl Carbitol,C=COCCOCCO,929-37-3,7.010812928,1.35399179,0.38,high-fidelity RED
+"3-Butoxy-1,2-Propanediol",CCCCOCC(O)CO,624-52-2,7.522637524,1.099540399,0.38,low-fidelity RED
+"2-Isopropyl-1,3-Propanediol",CC(C)C(CO)CO,2612-27-3,6.837886162,1.039322485,0.39,low-fidelity RED
+"Propanoic Acid, 2-Chloro-",,598-78-7,5.657749093,0.952154204,0.4,low-fidelity RED
+"2-Isopropyl-1,4-Butanediol",CC(C)C(CO)CCO,39497-66-0,7.163797097,1.159329663,0.4,low-fidelity RED
+2-Chloropropanoic Acid,,7474-05-07 00:00:00,5.657749093,0.952154204,0.4,low-fidelity RED
+Ethylene Glycol Mono N-Propyl Ether,CCCOCCO,2807-30-9,7.187606477,0.936015899,0.4,high-fidelity RED
+"2-Propanol, 1,1 ,1  -Nitrilotris-",CC(O)CN(CC(C)O)CC(C)O,122-20-3,6.488938159,1.046014338,0.41,low-fidelity RED
+2-Ethenoxyethanol,C=COCCO,764-48-7,6.462381317,1.145070492,0.41,low-fidelity RED
+"2,6-Heptanediol",CC(O)CCCC(C)O,5969-12-0,7.19840516,0.944228487,0.41,low-fidelity RED
+n-Butylhydroperoxide,CCCCOO,4813-50-7,6.297872342,1.023666461,0.42,low-fidelity RED
+"2,3-Hexanediol",CCCC(O)C(C)O,617-30-1,6.376603722,1.057783371,0.42,low-fidelity RED
+Tetraethylene Glycol,OCCOCCOCCOCCO,112-60-7,7.412964078,0.698285925,0.42,low-fidelity RED
+"2-Methyl-2,3-Pentanediol",CCC(O)C(C)(C)O,7795-80-4,6.592068399,1.123110198,0.43,low-fidelity RED
+l-Argininosuccinic Acid,N/C(=N\CCC[C@H](N)C(=O)O)N[C@@H](CC(=O)O)C(=O)O,2387-71-5,6.663314412,1.838860559,0.43,low-fidelity RED
+"1,7-Heptanediol",OCCCCCCCO,629-30-1,7.549500588,0.717080821,0.43,low-fidelity RED
+"2,3-Dimethyl-1,3-Butanediol",CC(CO)C(C)(C)O,24893-35-4,7.020888596,1.103625307,0.43,low-fidelity RED
+Gamma.-Aminovaleric Acid,CC(N)CCC(=O)O,13880-74-5,6.658268799,1.181690823,0.44,low-fidelity RED
+"1,4-Hexanediol",CCC(O)CCCO,16432-53-4,7.503134086,1.117444363,0.44,low-fidelity RED
+"1,4-Heptanediol",CCCC(O)CCCO,40646-07-9,7.840363161,1.115608657,0.45,low-fidelity RED
+Methoxyacetic Acid,COCC(=O)O,625-45-6,5.47492238,1.03886412,0.45,low-fidelity RED
+"2,5-Hexanediol",CC(O)CCC(C)O,2935-44-6,6.884945873,0.847428577,0.45,low-fidelity RED
+Octanedioic Acid,O=C(O)CCCCCCC(=O)O,505-48-6,6.691589472,0.971488411,0.45,low-fidelity RED
+"1,8-Octanediol",OCCCCCCCCO,629-41-4,7.549500588,0.717080821,0.46,low-fidelity RED
+"2,2-Dimethyl-1,4-Butanediol",CC(C)(CO)CCO,32812-23-0,6.462012132,1.152436838,0.46,low-fidelity RED
+Norvaline,CCCC(N)C(=O)O,6600-40-4,6.160855405,1.190194142,0.46,low-fidelity RED
+"2-Ethyl-1,3-Pentanediol",CCC(O)C(CC)CO,29887-11-4,7.054948331,1.182513269,0.47,low-fidelity RED
+Diethyl Laevo-Tartrate,CCOC(=O)C(O)C(O)C(=O)OCC,87-91-2,6.921550129,0.994529513,0.47,low-fidelity RED
+"2,2-Difluoro-Ethanol",OCC(F)F,359-13-7,6.281848145,0.959058518,0.47,low-fidelity RED
+"2-Sec-Butyl-1,3-Propanediol",CCC(C)C(CO)CO,33673-01-7,6.797960703,1.140481543,0.48,low-fidelity RED
+"1-Butanol, 2-Amino-",CCC(N)CO,96-20-8,6.792724686,1.125267678,0.48,low-fidelity RED
+4-Aminobutyric Acid,NCCCC(=O)O,56-12-2,6.516673106,1.196713492,0.48,low-fidelity RED
+Hexylene Glycol,CC(O)CC(C)(C)O,107-41-5,6.921182346,1.058869009,0.48,low-fidelity RED
+Ethylene Glycol Monoisopropyl Ether,CC(C)OCCO,109-59-1,6.988805941,1.047059192,0.48,high-fidelity RED
+Diethylenetriamine,NCCNCCN,111-40-0,5.635620809,1.135012051,0.48,high-fidelity RED
+"2,4-Heptanediol",CCCC(O)CC(C)O,20748-86-1,6.77916988,1.092182867,0.49,low-fidelity RED
+"2,3-Heptanediol",CCCCC(O)C(C)O,21508-07-6,6.768750873,1.098280489,0.5,low-fidelity RED
+Lysine,NCCCC[C@H](N)C(=O)O,56-87-1,6.759223714,1.403529641,0.5,low-fidelity RED
+Dl-Methoxyalanine,COCC(N)C(=O)O,4219-94-7,6.100681701,1.204768623,0.5,low-fidelity RED
+Hexylene Glycol,CC(O)CC(C)(C)O,107-41-5,6.921182346,1.058869009,0.51,low-fidelity RED
+"3-Methyl-1,2-Butanediol",CC(C)C(O)CO,50468-22-9,7.3732174,1.022248083,0.51,low-fidelity RED
+"1,3-Hexanediol",CCCC(O)CCO,21531-91-9,7.283318531,1.077067243,0.51,low-fidelity RED
+Norleucine,CCCCC(N)C(=O)O,327-57-1,6.553307701,1.207749076,0.52,low-fidelity RED
+n-Ethyl Formamide,CCNC=O,627-45-2,5.713730067,1.023886296,0.52,high-fidelity RED
+"Acetic Acid, Hydroxy-, Ethyl Ester",CCOC(=O)CO,623-50-7,6.991640738,0.965212386,0.53,low-fidelity RED
+"2,2-Dimethyl-1,3-Pentanediol",CCC(O)C(C)(C)CO,2157-31-5,6.586352077,1.203226013,0.53,low-fidelity RED
+"1,5-Hexanediol",CC(O)CCCCO,928-40-5,8.556821993,0.958712783,0.53,low-fidelity RED
+"2-Methyl-2,3-Butanediol",CC(O)C(C)(C)O,5396-58-7,6.716608571,0.942411086,0.54,low-fidelity RED
+Azelaic Acid,O=C(O)CCCCCCCC(=O)O,123-99-9,6.691589472,0.971488411,0.54,low-fidelity RED
+"2,2-Dimethyl-1,3-Butanediol",CC(O)C(C)(C)CO,76-35-7,6.989546539,1.068052972,0.54,low-fidelity RED
+"3-Allyloxy-1,2-Propanediol",C=CCOCC(O)CO,123-34-2,7.325569202,1.369648591,0.54,low-fidelity RED
+"2,2-Diethyl-1,3-Propanediol",CCC(CC)(CO)CO,115-76-4,5.78565908,1.039528664,0.54,low-fidelity RED
+n-Propylglycine,CCCNCC(=O)O,6939-13-5,5.594246896,1.207677514,0.54,low-fidelity RED
+"3-(3-Methylbutoxy)Propane-1,2-Diol",CC(C)CCOCC(O)CO,627-92-9,7.454504847,1.207471765,0.54,low-fidelity RED
+Methylethanolamine,CNCCO,109-83-1,6.675683864,1.074850786,0.55,low-fidelity RED
+"3-Methyl-2,4-Pentanediol",CC(O)C(C)C(C)O,5683-44-3,6.323902676,0.949355518,0.55,low-fidelity RED
+"1,3-Heptanediol",CCCCC(O)CCO,23433-04-7,7.776760234,1.089322441,0.55,low-fidelity RED
+2-Buten-1-Ol,CC=CCO,6117-91-5,6.613469656,1.141246918,0.56,low-fidelity RED
+"1,3-Octanediol",CCCCCC(O)CCO,23433-05-8,7.902487518,1.10639911,0.56,low-fidelity RED
+"1,2-Octanediol",CCCCCCC(O)CO,1117-86-8,7.445262513,1.022236937,0.56,low-fidelity RED
+Cis-2-Butene-1-Ol,C/C=C\CO,4088-60-2,6.12238743,1.12658416,0.56,low-fidelity RED
+3-Methyl Allyl Alcohol,,504-61-0,6.501690639,1.067099699,0.56,high-fidelity RED
+Propylene Chlorohydrin,CC(O)CCl,127-00-4,6.12419121,0.872550746,0.57,high-fidelity RED
+Pimelic Acid,O=C(O)CCCCCC(=O)O,111-16-0,6.691589472,0.971488411,0.57,low-fidelity RED
+"2-Ethyl-1,3-Butanediol",CCC(CO)C(C)O,66553-17-1,7.04575162,1.132684995,0.57,low-fidelity RED
+t-Butyl Hydroperoxide,CC(C)(C)OO,75-91-2,5.902966369,0.95031358,0.57,low-fidelity RED
+Methyl Laevo-Lactate,COC(=O)[C@H](C)O,27871-49-4,6.641059309,0.961860743,0.57,low-fidelity RED
+"2-Methyl-1,3-Pentanediol",CCC(O)C(C)CO,149-31-5,7.116328209,1.126199693,0.57,low-fidelity RED
+Methyl Lactate,COC(=O)C(C)O,547-64-8,6.925389212,0.760734427,0.57,low-fidelity RED
+Diisopropanolamine,CC(O)CNCC(C)O,110-97-4,6.802258753,1.060971243,0.58,low-fidelity RED
+2-Methoxy Propanol-1,COC(C)CO,1589-47-5,6.809446468,1.053827007,0.59,low-fidelity RED
+"2,2-Dimethyl-1-Propanol (Neopentyl Alc.)",CC(C)(C)CO,75-84-3,6.050391602,0.845145669,0.6,high-fidelity RED
+"1,2-Heptanediol",CCCCCC(O)CO,3710-31-4,7.468133441,1.023479929,0.6,low-fidelity RED
+Ethyl (2S)-2-Hydroxypropanoate,CCOC(=O)[C@H](C)O,687-47-8,6.974171223,0.981263433,0.6,low-fidelity RED
+3-Isopropenyl Pentane Dioic Acid,C=C(C)C(CC(=O)O)CC(=O)O,6839-75-4,6.05344556,1.256429574,0.6,low-fidelity RED
+1-Hydroxy-4-Methyl-2-Pentanone,C=C(C)CC(O)CO,68113-55-3,7.087613776,1.186028892,0.6,low-fidelity RED
+"3,4-Dimethyl-1,4-Pentanediol",CC(CCO)C(C)(C)O,63521-36-8,7.380173531,1.157471153,0.6,low-fidelity RED
+"3-Methyl-1,3-Butanediol",CC(C)(O)CCO,2568-33-4,7.001098805,1.048928837,0.6,low-fidelity RED
+"2,3-Butadiene-1-Ol",C=C=CCO,18913-31-0,6.098443742,1.138048083,0.61,high-fidelity RED
+"1,2-Ethanediol Monoacetate",CC(=O)OCCO,542-59-6,7.672861992,0.857767273,0.61,low-fidelity RED
+Methyl 3-Hydroxybutyrate,COC(=O)CC(C)O,1487-49-6,7.184261304,1.03946608,0.61,low-fidelity RED
+3-Buten-2-Ol,C=CC(C)O,598-32-3,6.336114957,1.058794795,0.61,low-fidelity RED
+2-Butenoic Acid,CC=CC(=O)O,3724-65-0,5.8085025,1.153740392,0.62,low-fidelity RED
+Diethylene Glycol Monomethyl Ether,COCCOCCO,111-77-3,6.313209182,0.944416017,0.62,high-fidelity RED
+"1,2-Nonanediol",CCCCCCCC(O)CO,42789-13-9,7.445262513,1.022236937,0.63,low-fidelity RED
+"2-Methyl-2-Propyl-1,3-Propanediol",CCCC(C)(CO)CO,78-26-2,5.50964497,1.10638487,0.63,low-fidelity RED
+"2,4-Diethyl-1,5-Pentanediol",CCC(CO)CC(CC)CO,57987-55-0,7.128653483,1.043039698,0.64,low-fidelity RED
+Ethyl Lactate,CCOC(=O)C(C)O,97-64-3,6.744173857,0.769052619,0.64,high-fidelity RED
+1-Pentanol,CCCCCO,71-41-0,7.529817963,0.722764251,0.64,high-fidelity RED
+2-Propanol,CC(C)O,67-63-0,6.42319742,0.708942407,0.64,high-fidelity RED
+"N,N-Dimethylglycine",CN(C)CC(=O)O,1118-68-9,5.724922263,1.08938066,0.64,low-fidelity RED
+3-Ethoxypropionic Acid,CCOCCC(=O)O,4324-38-3,6.150663108,1.097270204,0.64,low-fidelity RED
+"2-Propyl-1,3-Propanediol",CCCC(CO)CO,2612-28-4,6.740978583,0.998687321,0.65,low-fidelity RED
+6-Aminohexanoic Acid,NCCCCCC(=O)O,60-32-2,6.530344899,1.226895502,0.65,low-fidelity RED
+"2,3-Pentanediol",CCC(O)C(C)O,42027-23-6,6.600101547,1.036187117,0.65,low-fidelity RED
+"2-Methyl-2-Ethyl-1,3-Propanediol",CCC(C)(CO)CO,77-84-9,6.032220684,1.036867189,0.65,low-fidelity RED
+2-Chloro-1-Propanol,CC(Cl)CO,78-89-7,6.292766415,0.934611127,0.65,low-fidelity RED
+"Pentanedioic Acid, Monomethyl Ester",COC(=O)CCCC(=O)O,1501-27-5,6.760857626,1.020478856,0.65,low-fidelity RED
+2-Butanol,CCC(C)O,78-92-2,6.683022388,0.739425096,0.65,high-fidelity RED
+Triethylene Glycol Monomethyl Ether,COCCOCCOCCO,112-35-6,6.77202418,1.116951759,0.65,high-fidelity RED
+2-Pentanol,CCCC(C)O,6032-29-7,6.738494319,0.759427534,0.65,high-fidelity RED
+"2,3-Dimethyl-1,2-Butanediol",CC(C)C(C)(O)CO,66553-15-9,6.598237036,1.104734529,0.66,low-fidelity RED
+1-Butanol,CCCCO,71-36-3,7.045660696,0.716335298,0.66,high-fidelity RED
+"Dextro,Laevo-Valine",CC(C)C(N)C(=O)O,516-06-3,6.127294292,1.172929305,0.67,low-fidelity RED
+"2-Methyl-2,4-Hexanediol",CCC(O)CC(C)(C)O,66225-35-2,6.203348749,1.157484178,0.67,low-fidelity RED
+Valine,CC(C)[C@H](N)C(=O)O,72-18-4,6.113315915,1.171184466,0.67,low-fidelity RED
+Methylglycine,CNCC(=O)O,107-97-1,5.914054359,1.113584463,0.67,low-fidelity RED
+2-Allyloxyethanol,C=CCOCCO,111-45-5,7.091100787,1.19300079,0.68,low-fidelity RED
+Hydroxycaproic Acid,O=C(O)CCCCCO,1191-25-9,7.958745635,1.004146391,0.69,low-fidelity RED
+"2,3-Dimethyl-2,3-Butanediol",CC(C)(O)C(C)(C)O,76-09-5,6.092942107,0.851536201,0.69,low-fidelity RED
+1-Propanol,CCCO,71-23-8,6.630493679,0.712522158,0.69,high-fidelity RED
+6-Aminohexanol   (6-Amino-1-Hexanol),NCCCCCCO,4048-33-3,7.382092563,1.034670418,0.69,low-fidelity RED
+n-Octadecyl-D-Gluconamide,CCCCCCCCCCCCCCCCCCNC(=O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,18375-66-1,6.91558973,1.580498964,0.7,low-fidelity RED
+3-Mercaptoisobutyric Acid,CC(CS)C(=O)O,26473-47-2,6.416085553,1.192020236,0.7,low-fidelity RED
+3-Methoxy-3-Methyl Butanol,COC(C)(C)CCO,56539-66-3,6.877721685,1.063028741,0.71,high-fidelity RED
+"2-Ethyl-1,2-Hexanediol",CCCC(O)C(CC)CO,94-96-2,6.938095861,1.234104664,0.71,low-fidelity RED
+"3-Methyl-2,3-Pentanediol",CCC(C)(O)C(C)O,63521-37-9,6.994418445,1.083699183,0.71,low-fidelity RED
+"Hexane 1,6 Diol",OCCCCCCO,629-11-8,7.515951116,0.851025234,0.72,high-fidelity RED
+Furfuryl Alcohol,OCc1ccco1,98-00-0,7.314684264,1.220240275,0.72,high-fidelity RED
+2-Chlorobutanoic Acid,CCC(Cl)C(=O)O,4170-24-5,5.647819135,1.114610877,0.72,low-fidelity RED
+3-Chloropropanoic Acid,O=C(O)CCCl,107-94-8,5.523667131,1.000004983,0.72,low-fidelity RED
+"1-Propanol, 1-Methoxy-",CCC(O)OC,28677-93-2,6.464061335,1.092358511,0.72,low-fidelity RED
+"2-Methyl-1,5-Pentanediol",CC(CO)CCCO,42856-62-2,7.870576152,1.118699052,0.72,low-fidelity RED
+"1,2-Decanediol",CCCCCCCCC(O)CO,1119-86-4,7.445262513,1.022236937,0.73,low-fidelity RED
+Ethylene Chlorohydrin,OCCCl,107-07-3,6.054461806,0.8051344,0.73,high-fidelity RED
+Trans-2-Pentenoic Acid,CC/C=C/C(=O)O,13991-37-2,5.940980879,1.205432989,0.74,low-fidelity RED
+Acryloxy Propionic Acid,C=CC(=O)OCCC(=O)O,24615-84-7,6.737077091,1.386174932,0.74,low-fidelity RED
+2-Bromobutanoic Acid,CCC(Br)C(=O)O,80-58-0,6.246161907,1.160622919,0.74,low-fidelity RED
+Cis-3-Pentenoic Acid,C/C=C\CC(=O)O,33698-87-2,5.489433579,1.226423476,0.74,low-fidelity RED
+Cyclohexyl Peroxide,OOC1CCCCC1,766-07-4,6.137927565,1.092122327,0.74,low-fidelity RED
+Cis-2-Pentenoic Acid,CC/C=C\C(=O)O,16666-42-5,6.008730157,1.205276564,0.74,low-fidelity RED
+Trans-3-Pentenoic Acid,C/C=C/CC(=O)O,1617-32-9,6.047551541,1.23335991,0.74,low-fidelity RED
+Diethylene Glycol Monoethyl Ether,CCOCCOCCO,111-90-0,7.312240887,1.086609619,0.74,high-fidelity RED
+"1,10-Decanediol",OCCCCCCCCCCO,112-47-0,7.549500588,0.717080821,0.75,low-fidelity RED
+"3-Methyl-1,5-Pentanediol",CC(CCO)CCO,4457-71-0,7.229399191,0.979657768,0.75,low-fidelity RED
+2-Methyl-2-Butanol,CCC(C)(C)O,75-85-4,6.271447518,0.752971208,0.76,high-fidelity RED
+Leucic Acid,CC(C)CC(O)C(=O)O,498-36-2,6.390179793,1.141439852,0.76,low-fidelity RED
+"(R*,S*)-2-Mercapto-3-Butanol",CC(O)C(C)S,37887-04-0,6.319045198,1.012357854,0.76,low-fidelity RED
+"2,4-Pentanediol",CC(O)CC(C)O,625-69-4,6.762434072,0.924769432,0.76,low-fidelity RED
+Methyl Diethanolamine,CN(CCO)CCO,105-59-9,6.71739171,1.061791567,0.76,low-fidelity RED
+Tripropylene Glycol,CC(O)COC(C)COC(C)CO,24800-44-0,7.38801367,1.303522043,0.76,low-fidelity RED
+"Meso-2,4-Pentanediol",,3950-21-8,6.762434072,0.924769432,0.76,low-fidelity RED
+2-Bromo Allyl Alcohol,,598-19-6,6.235611461,1.103044078,0.76,low-fidelity RED
+2-Methylenebutanoic Acid,C=C(CC)C(=O)O,3586-58-1,5.618324836,1.116360404,0.76,low-fidelity RED
+"2,3-Dimethyl-1,3-Pentanediol",CCC(C)(O)C(C)CO,66225-52-3,7.063817922,1.180321639,0.76,low-fidelity RED
+1-Amino-2-Propanol,CC(O)CN,78-96-6,6.765140627,0.979428598,0.77,low-fidelity RED
+Hydroxymethyl Methacrylate,C=C(C)C(=O)OCO,21982-30-9,6.699371542,1.251736706,0.77,low-fidelity RED
+3-Methyl-2-Butenoic Acid,CC(C)=CC(=O)O,541-47-9,5.899667304,1.108930503,0.77,low-fidelity RED
+Trans-2-Methyl-2-Butenoic Acid,,80-59-1,5.530947361,1.163787644,0.77,low-fidelity RED
+Cis-2-Methyl-2-Butenoic Acid,C/C=C(\C)C(=O)O,565-63-9,5.530947361,1.163787644,0.77,low-fidelity RED
+"1,2-Hexanediol",CCCCC(O)CO,6920-22-5,7.342499119,0.996828048,0.77,low-fidelity RED
+Tiglic Acid,CC=C(C)C(=O)O,13201-46-2,5.713434602,1.120379273,0.77,low-fidelity RED
+1-Aminocyclopropane Carboxylic Acid,NC1(C(=O)O)CC1,22059-21-8,5.80531265,1.144406206,0.77,high-fidelity RED
+Trilactic Acid,CC(O)C(=O)OC(C)C(=O)OC(C)C(=O)O,78024-33-6,6.853013435,1.254994865,0.77,low-fidelity RED
+"Adipic Acid (1,6-Hexanedioic)",O=C(O)CCCCC(=O)O,124-04-9,6.521844585,1.062921082,0.78,high-fidelity RED
+Isoleucine,CCC(C)C(N)C(=O)O,73-32-5,6.373877491,1.265628912,0.78,low-fidelity RED
+"1,3-Pentanediol",CCC(O)CCO,3174-67-2,6.945038777,1.06621559,0.78,low-fidelity RED
+"2-Methyl-1,2-Butanediol",CCC(C)(O)CO,41051-72-3,6.219374363,1.071561429,0.78,low-fidelity RED
+"Dextro,Laevo-Isoleucine",,443-79-8,6.373877491,1.265628912,0.78,low-fidelity RED
+2-Methyl-1-Butanol,CCC(C)CO,137-32-6,6.752373651,0.963522289,0.79,high-fidelity RED
+"1,2-Cyclohexanedicarboxylic Acid",O=C(O)C1CCCCC1C(=O)O,1687-30-5,6.098956054,1.08915553,0.79,low-fidelity RED
+"1,2-Pentanediol",CCCC(O)CO,5343-92-0,6.847095145,0.985352378,0.79,low-fidelity RED
+2-Hydroxy Caproic Acid,CCCCC(O)C(=O)O,6064-63-7,6.620513461,1.117947381,0.79,low-fidelity RED
+Triethylene Tetramine,NCCNCCNCCN,112-24-3,5.471917474,1.178059937,0.8,low-fidelity RED
+2-Aminoethoxyethanol,NCCOCCO,929-06-6,7.381589206,1.037279084,0.8,low-fidelity RED
+2-Methyl-3-Butenoic Acid,C=CC(C)C(=O)O,53774-20-2,6.160098891,1.209018208,0.8,low-fidelity RED
+"2,3-Dichloropropanol",OCC(Cl)CCl,616-23-9,5.934283265,1.039138907,0.8,high-fidelity RED
+Allyl Alcohol,C=CCO,107-18-6,6.224240099,0.979502277,0.8,high-fidelity RED
+Ethyl Carbamate,CCOC(N)=O,51-79-6,6.557462354,0.968754516,0.8,high-fidelity RED
+Isobutyl Alcohol,CC(C)CO,78-83-1,6.896417035,0.722972204,0.8,high-fidelity RED
+Methyl Ethyl Pyruvic Acid,CCC(C)C(=O)C(=O)O,1460-34-0,5.902510177,1.163952074,0.81,low-fidelity RED
+"2,2-Dimethyl-1,3-Propanediol",CC(C)(CO)CO,126-30-7,6.004003703,0.972238756,0.81,low-fidelity RED
+"1,4-Cyclohexanedimethanol",OCC1CCC(CO)CC1,105-08-8,6.485538366,1.040468869,0.81,low-fidelity RED
+"Butanal, Oxime",CCC/C=N/O,110-69-0,5.876052903,1.25499558,0.81,low-fidelity RED
+2-Chloro Allyl Alcohol,C=C(Cl)CO,5976-47-6,5.73817891,1.001898956,0.82,high-fidelity RED
+Tetraethylenepentamine,NCCNCCNCCNCCN,112-57-2,5.471917474,1.178059937,0.82,low-fidelity RED
+Acetoxyacetic Acid,CC(=O)OCC(=O)O,13831-30-6,6.554346224,1.041238672,0.82,low-fidelity RED
+"1,2-Undecanediol",CCCCCCCCCC(O)CO,13006-29-6,7.445262513,1.022236937,0.83,low-fidelity RED
+Glyceryl 5-Hydroxydecanoate,CCCCCC(O)CCCC(=O)OCC(O)CO,26446-31-1,8.532696558,1.381116564,0.83,low-fidelity RED
+"1,4-Pentanediol",CC(O)CCCO,626-95-9,8.276753913,0.965215304,0.83,low-fidelity RED
+Cyclobutanol,OC1CCC1,2919-23-5,6.503274824,0.894715626,0.83,low-fidelity RED
+3-Ethoxypropan-1-Ol,CCOCCCO,111-35-3,7.049440339,0.985458207,0.84,low-fidelity RED
+Pentaethylene Hexamine,NCCNCCNCCNCCNCCN,4067-16-7,5.471917474,1.178059937,0.84,low-fidelity RED
+Acetic Acid,CC(=O)O,64-19-7,5.775730727,0.705906352,0.84,high-fidelity RED
+3-Mercapto-2-Methyl-1-Butanol,CC(S)C(C)CO,227456-33-9,6.837610172,1.152441166,0.85,low-fidelity RED
+4-Penten-1-Ol,C=CCCCO,821-09-0,7.362243292,1.134472058,0.85,low-fidelity RED
+Grape Butyrate,CCOC(=O)CC(C)O,5405-41-4,7.278480844,1.047784889,0.85,low-fidelity RED
+Dimethyl Pyruvic Acid,CC(C)C(=O)C(=O)O,759-05-7,6.2190176,1.067464559,0.85,low-fidelity RED
+"1,3-Undecanediol",CCCCCCCCC(O)CCO,6071-32-5,7.87919001,1.104163853,0.85,low-fidelity RED
+Alanine,C[C@H](N)C(=O)O,56-41-7,6.203470239,1.01084678,0.86,low-fidelity RED
+Crotonic Acid,C/C=C/C(=O)O,107-93-7,5.908234437,1.080496555,0.86,high-fidelity RED
+3-Methoxy Butanol,COC(C)CCO,2517-43-3,7.118831222,1.079432308,0.86,high-fidelity RED
+Diacetin,CC(=O)OCC(O)COC(C)=O,25395-31-7,7.576120882,0.954404832,0.86,low-fidelity RED
+s-Butyl Glycolate,,37160-61-5,7.173212352,1.225177189,0.86,low-fidelity RED
+Cyclopopanecaboxylic Acid,O=C(O)C1CC1,1759-53-1,5.824972015,1.057552829,0.86,low-fidelity RED
+Caramel Furanone,CC1=C(O)C(=O)OC1C,28664-35-9,7.62745613,1.394146601,0.86,low-fidelity RED
+"4-Methylcyclohexane-1,2-Dicarboxylic Acid",CC1CCC(C(=O)O)C(C(=O)O)C1,57567-84-7,6.051829307,1.315488807,0.86,low-fidelity RED
+Sec-Butyl Glycolate,CCC(C)OC(=O)CO,E13626,7.173212352,1.225177189,0.86,low-fidelity RED
+Acetyl Ethyl Carbinol,CCC(O)C(C)=O,3142-66-3,6.454780909,1.092024219,0.87,low-fidelity RED
+α-Ethylglutamic Acid,,-,5.901288798,1.388797295,0.87,low-fidelity RED
+2-Hydroxypropyl Acrylate,C=CC(=O)OCC(C)O,999-61-1,7.538921414,1.289996442,0.87,low-fidelity RED
+"1,3-Dichloro-2-Propanol",OC(CCl)CCl,96-23-1,5.97625949,0.948601869,0.87,high-fidelity RED
+Isoamyl Alcohol (3-Methyl-1-Butanol),CC(C)CCO,123-51-3,7.267110466,0.751315351,0.87,high-fidelity RED
+1-Hexanol,CCCCCCO,111-27-3,7.340856582,0.730351892,0.87,high-fidelity RED
+Formic Acid,O=CO,64-18-6,6.044313432,0.731649739,0.87,high-fidelity RED
+3-Methyl-2-Butanol,CC(C)C(C)O,598-75-4,6.366461024,0.856323361,0.87,high-fidelity RED
+"1-Propanol, 3-Bromo-",OCCCBr,627-18-9,7.275731406,0.999289246,0.87,low-fidelity RED
+2-Mercaptopropionic Acid,CC(S)C(=O)O,79-42-5,5.905663792,1.01166936,0.88,low-fidelity RED
+Diaminopimelic Acid,NC(CCCC(N)C(=O)O)C(=O)O,922-54-3,6.65846209,1.241181894,0.88,low-fidelity RED
+t-Butyl Alcohol,CC(C)(C)O,75-65-0,5.968787899,0.727317599,0.88,high-fidelity RED
+3-Chloro Allyl Alcohol,OCC=CCl,29560-84-7,5.707550978,1.090044831,0.88,high-fidelity RED
+(E)-2-Penten-1-Ol,CC/C=C/CO,1576-96-1,6.312775121,1.152768938,0.89,low-fidelity RED
+(Z)-2-Penten-1-Ol,CC/C=C\CO,1576-95-0,6.344088714,1.132778072,0.89,low-fidelity RED
+Dilactic Acid,CC(OC(C)C(=O)O)C(=O)O,19201-34-4,6.227142527,1.075880579,0.89,low-fidelity RED
+2-Penten-1-Ol,CCC=CCO,20273-24-9,6.165579633,1.158236846,0.89,low-fidelity RED
+Dibutyl Tartrate,CCCCOC(=O)[C@H](O)[C@@H](O)C(=O)OCCCC,87-92-3,7.348297568,1.060215042,0.89,low-fidelity RED
+2-Methylbutyric Acid,,116-53-0,6.391833155,1.06923229,0.9,low-fidelity RED
+Cyclobutane Carboxylic Acid,O=C(O)C1CCC1,3721-95-7,5.915778005,1.141343207,0.9,low-fidelity RED
+4-Methyl-2-Oxovaleric Acid,CC(C)CC(=O)C(=O)O,816-66-0,5.856332266,1.104362167,0.9,low-fidelity RED
+"1-Butanol , 4-Methoxy-",COCCCCO,111-32-0,6.571227491,0.895380146,0.9,low-fidelity RED
+"2-Butanone, 3-Hydroxy-",CC(=O)C(C)O,513-86-0,6.629068376,0.885425081,0.9,low-fidelity RED
+2-Methylbutanoic Acid,CCC(C)C(=O)O,600-07-7,6.391833155,1.06923229,0.9,low-fidelity RED
+2-Bromopopanoic Acid,CC(Br)C(=O)O,598-72-1,6.028918635,1.009650949,0.9,low-fidelity RED
+(Z)-3-Penten-1-Ol,C/C=C\CCO,764-38-5,6.206412065,1.17127284,0.9,low-fidelity RED
+"2,4-Dimethyl-2,3-Pentanediol",CC(C)C(O)C(C)(C)O,66225-53-4,6.34705455,1.069904871,0.9,low-fidelity RED
+Methoxy Methanol,COCO,4461-52-3,5.802893005,0.8292952,0.9,high-fidelity RED
+"Ethanol, 2,2-Dichloro-",OCC(Cl)Cl,598-38-9,6.246747906,0.914137816,0.9,low-fidelity RED
+Levulinic Acid,CC(=O)CCC(=O)O,123-76-2,6.173803072,1.03116408,0.9,low-fidelity RED
+3-Mercapto-3-Methyl Butanol,CC(C)(S)CCO,34300-94-2,6.620376443,1.154684455,0.9,low-fidelity RED
+(E)-3-Penten-1-Ol,C/C=C/CCO,764-37-4,6.656314416,1.178143906,0.9,low-fidelity RED
+"Cyclohexane-1,4-Dicarboxylic Acid",O=C(O)C1CCC(C(=O)O)CC1,1076-97-7,5.824972015,1.057552829,0.91,low-fidelity RED
+n-Glycylleucine,CC(C)CC(NC(=O)CN)C(=O)O,869-19-2,6.618915222,1.505204979,0.91,low-fidelity RED
+1-Hydroxy-2-Butanone,CCC(=O)CO,5077-67-8,6.645248828,0.985649698,0.91,low-fidelity RED
+3-Hydroxy-2-Methyl-Propanal,CC(C=O)CO,38433-80-6,7.160661905,1.076165136,0.91,low-fidelity RED
+n-Leucylglycine,CC(C)CC(N)C(=O)NCC(=O)O,686-50-0,6.227844208,1.505460517,0.91,low-fidelity RED
+"2-Methyl-1,3-Butanediol",CC(O)C(C)CO,684-84-4,7.18181921,1.026435538,0.91,low-fidelity RED
+"1,4-Cyclohexanedicarboxylic Acid",O=C(O)[C@H]1CC[C@H](C(=O)O)CC1,619-82-9,6.079080652,1.078600842,0.91,low-fidelity RED
+"1,11-Undecanediol",OCCCCCCCCCCCO,765-04-8,7.549500588,0.717080821,0.91,low-fidelity RED
+3-Oxohexanoic Acid Diglyceride,CCCC(=O)CC(=O)OCC(O)CO,91052-72-1,7.895846029,1.394318099,0.91,low-fidelity RED
+2-Methyl-1-Pentanol,CCCC(C)CO,105-30-6,6.801680679,1.033294541,0.91,high-fidelity RED
+l-Proline,O=C(O)[C@@H]1CCCN1,147-85-3,5.938580343,1.348872777,0.92,low-fidelity RED
+(+)-2-Butanol,,4221-99-2,6.678875345,0.739783866,0.92,low-fidelity RED
+2-Amino-1-Propanol,CC(N)CO,78-91-1,6.938822701,0.963398587,0.92,low-fidelity RED
+2-Methyl Cyclohexanol (Mix),CC1CCCCC1O,583-59-5,6.302536987,1.197194558,0.93,high-fidelity RED
+"2,2-Dimethyl-3-Hydroxypropyl 2,2-Dimethyl-3-Hydroxypropionate",CC(C)(CO)COC(=O)C(C)(C)CO,1115-20-4,6.042821034,1.398624456,0.94,low-fidelity RED
+"2,2,4-Trimethyl-1,3-Pentanediol",CC(C)C(O)C(C)(C)CO,144-19-4,6.523384263,1.194349385,0.94,low-fidelity RED
+"1,4-Undecanediol",CCCCCCCC(O)CCCO,E16487,8.078937868,1.074787044,0.94,low-fidelity RED
+Dipropylene Glycol,OCCCOCCCO,2396-61-4,7.555964711,1.092057424,0.94,high-fidelity RED
+"2-Propanol, 1,3-Dimethoxy-",COCC(O)COC,623-69-8,6.3492876,0.992890392,0.95,low-fidelity RED
+Propyl Lactate,CCCOC(=O)C(C)O,616-09-1,7.012048895,0.963043686,0.95,low-fidelity RED
+"Dextro,Laevo-Methionine",CSCCC(N)C(=O)O,59-51-8,6.218352046,1.435108297,0.96,low-fidelity RED
+3-Oxodecanoic Acid Glyceride,CCCCCCCCCC(=O)CC(=O)OCC(O)CO,91052-70-9,8.400248202,1.388443211,0.96,low-fidelity RED
+Sucrose,OCC1O[C@H](OC2(CO)O[C@H](CO)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O,57-50-1,6.891285727,1.89667229,0.96,low-fidelity RED
+4-Penten-2-Ol,C=CCC(C)O,625-31-0,6.895825707,1.167741795,0.96,low-fidelity RED
+Homocysteine,NC(CCS)C(=O)O,6027-13-0,6.343837245,1.341521088,0.96,low-fidelity RED
+"Dextro,Laevo-Methionine",CSCCC(N)C(=O)O,59-51-8,6.218352046,1.435108297,0.96,low-fidelity RED
+Abhexone,CCC1OC(=O)C(O)=C1C,698-10-2,7.563373859,1.449452006,0.96,low-fidelity RED
+2-Propyn-1-Ol,C#CCO,107-19-7,5.983063624,0.981667811,0.96,high-fidelity RED
+Diethylene Glycol Monopropyl Ether,CCCOCCOCCO,6881-94-3,7.330598091,1.095589844,0.96,high-fidelity RED
+Methionine,CSCCC(N)C(=O)O,63-68-3,6.218352046,1.435108297,0.96,low-fidelity RED
+Methionine,CSCCC(N)C(=O)O,63-68-3,6.218352046,1.435108297,0.96,low-fidelity RED
+d-Camphoric Acid,CC1(C(=O)O)CC[C@H](C(=O)O)C1(C)C,124-83-4,5.839795469,1.52041714,0.97,low-fidelity RED
+"1,2-Dodecanediol",CCCCCCCCCCC(O)CO,1119-87-5,7.445262513,1.022236937,0.97,low-fidelity RED
+Acetaldol,CC(O)CC=O,107-89-1,7.057221023,1.091324324,0.97,low-fidelity RED
+(E)-3-Penten-2-Ol,C/C=C/C(C)O,3899-34-1,6.520414898,1.163414351,0.97,low-fidelity RED
+"2,4-Dimethyl-2,4-Pentanediol",CC(C)(O)CC(C)(C)O,24892-49-7,6.190189418,0.968821657,0.97,low-fidelity RED
+l-Pipecolic Acid,O=C(O)C1CCCCN1,3105-95-1,5.875669874,1.362104419,0.97,low-fidelity RED
+Endothal,O=C(O)C1C2CCC(O2)C1C(=O)O,145-73-3,6.070308996,1.28254611,0.97,low-fidelity RED
+2-(Diethylamino)Ethanol,CCN(CC)CCO,100-37-8,6.076320664,1.054533536,0.97,high-fidelity RED
+Methyl Glycolate,COC(=O)CO,96-35-5,6.89149991,0.951341882,0.98,low-fidelity RED
+3-Amino-1-Propanol,NCCCO,156-87-6,7.350869703,1.023872712,0.98,low-fidelity RED
+3-Chloro-1-Propanol,OCCCCl,627-30-5,6.638424994,0.888420436,0.98,high-fidelity RED
+3-Methyl Cyclohexanol (Mix),,591-23-1,6.366556834,1.23700688,0.98,high-fidelity RED
+Isooctyl Alcohol,,26952-21-6,7.898169901,1.128343796,0.98,high-fidelity RED
+2-Methyl-3-Buten-1-Ol,C=CC(C)CO,4516-90-9,6.684940194,1.170842023,0.98,low-fidelity RED
+2-Hydroxy Ethyl Methacrylate,C=C(C)C(=O)OCCO,12676-48-1,7.190540347,1.238119018,0.99,low-fidelity RED
+Ethyl Aconitate,CCOC(=O)C/C(=C/C(=O)[O-])C(=O)[O-],1321-30-8,6.247987188,1.442238847,0.99,low-fidelity RED
+Diethyl 1-Malate,,626-11-9,6.701078065,1.152657794,0.99,low-fidelity RED
+2-Hydroxyethyl Methacrylate,,868-77-9,7.190540347,1.238119018,0.99,low-fidelity RED
+4-Methyl Cyclohexanol (Mix),CC1CCC(O)CC1,589-91-3,5.91542128,1.128660971,0.99,high-fidelity RED
+Propylene Glycol Monomethyl Ether,COCC(C)O,107-98-2,6.424933008,0.922617887,0.99,high-fidelity RED
+l-Tyrosine,N[C@@H](Cc1ccc(O)cc1)C(=O)O,60-18-4,7.286287792,1.656700033,0.99,high-fidelity RED
+3-Bromo-3-Buten-1-Ol,C=C(Br)CCO,76334-36-6,7.014548724,1.1855832,0.99,low-fidelity RED
+(E)-3-Hexenoic Acid,CC/C=C/CC(=O)O,1577-18-0,5.71497474,1.232957151,1.0,low-fidelity RED
+(Z)-3-Hexenoic Acid,CC/C=C\CC(=O)O,1775-43-5,5.711996295,1.222916273,1.0,low-fidelity RED
+3-Hexenoic Acid,CCC=CCC(=O)O,4219-24-3,5.71497474,1.232957151,1.0,low-fidelity RED
+4-Piperidinecarboxylic Acid,O=C(O)C1CCNCC1,498-94-2,5.864788239,1.30916974,1.0,low-fidelity RED
+3-Mercaptopropionic Acid,O=C(O)CCS,107-96-0,6.316020737,1.130029454,1.0,low-fidelity RED

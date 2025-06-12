@@ -1,0 +1,22 @@
+Solvent,SMILES,CAS,G-score prediction,G-score prediction uncertainty,RED,Source
+n-Methyl Formamide,CNC=O,123-39-7,5.350220532,0.766856387,0.0,high-fidelity RED
+Urea Min Sphere,NC(N)=O,57-13-6,6.174419557,0.840330247,0.39,high-fidelity RED
+Adipamide,NC(=O)CCCCC(N)=O,628-94-4,7.149959786,0.998389021,0.39,low-fidelity RED
+Ethylene Cyanohydrin,N#CCCO,109-78-4,6.940665077,0.988872391,0.44,high-fidelity RED
+Water Complete Misc. (R=13.0),O,7732-18-5,5.597949718,0.677632578,0.6,high-fidelity RED
+n-Nitroso-N-Methylurea,CN(N=O)C(N)=O,684-93-5,5.789974083,1.292418659,0.63,low-fidelity RED
+Succinic Anhydride,O=C1CCC(=O)O1,108-30-5,6.666629374,1.044421245,0.68,high-fidelity RED
+Lactonitrile,CC(O)C#N,78-97-7,6.339248808,0.940336374,0.69,low-fidelity RED
+"Ethanol, 2-Nitro-",O=[N+]([O-])CCO,625-48-9,6.560300865,1.151809034,0.72,low-fidelity RED
+l-Glutathione,N[C@@H](CCC(=O)N[C@@H](CS)C(=O)NCC(=O)O)C(=O)O,70-18-8,6.728100971,1.899603853,0.74,low-fidelity RED
+Carbamyl Chloride,NC(=O)Cl,463-72-9,5.574921711,0.967328757,0.74,low-fidelity RED
+Cyanoacetic Acid,N#CCC(=O)O,372-09-8,6.147196539,1.090720371,0.75,low-fidelity RED
+Acetamide,CC(N)=O,60-35-5,6.176140702,0.836626847,0.85,high-fidelity RED
+n-(2-Hydroxyethyl)Acetamide,CC(=O)NCCO,142-26-7,7.148288838,1.156646836,0.87,low-fidelity RED
+Aminoacetonitrile,N#CCN,540-61-4,5.674765148,1.023679474,0.89,low-fidelity RED
+n-Methyldithiocarbamicacid,CNC(=S)S,144-54-7,5.590764935,1.169932581,0.89,low-fidelity RED
+n-Methyl Acetamide,CNC(C)=O,79-16-3,6.297452655,0.882172612,0.89,high-fidelity RED
+n-Methylolacrylamide,,160278-55 -7,6.633055376,1.324651831,0.93,low-fidelity RED
+Adipic Dihydrazide,NNC(=O)CCCCC(=O)NN,1071-93-8,7.122675685,1.193231044,0.93,low-fidelity RED
+"2-Bromo-2-Nitropropane-1,3-Diol",O=[N+]([O-])C(Br)(CO)CO,52-51-7,5.334990181,1.273545368,0.97,low-fidelity RED
+Glycerol Carbonate,O=C1OCC(CO)O1,931-40-8,8.683247316,1.01578889,0.99,low-fidelity RED
