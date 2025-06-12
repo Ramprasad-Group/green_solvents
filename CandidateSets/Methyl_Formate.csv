@@ -1,0 +1,289 @@
+Solvent,SMILES,CAS,G-score prediction,G-score prediction uncertainty,RED,Source
+Methyl Formate,COC=O,107-31-3,5.310406021,0.747488817,0.0,high-fidelity RED
+Dimethyl Carbonate,COC(=O)OC,616-38-6,6.423695125,0.737676432,0.17,high-fidelity RED
+Diacetone Alcohol,CC(=O)CC(C)(C)O,123-42-2,6.52180198,1.007195446,0.3,high-fidelity RED
+"1-Ethoxy-2,2,2-Trifluoro-Ethanol",CCOC(O)C(F)(F)F,433-27-2,5.541762105,1.218822018,0.45,estimated
+Ethyl Formate,CCOC=O,109-94-4,5.859310135,0.773842188,0.46,high-fidelity RED
+Methyl Acrylate,C=CC(=O)OC,96-33-3,6.0069426,1.082046224,0.47,high-fidelity RED
+Butoxy Ethoxy Propanol,CCCCOCC(O)COCC,39332-55-3,6.724972461,1.616182308,0.49,high-fidelity RED
+Vinyl Formate,C=COC=O,692-45-5,5.46969088,1.085582981,0.49,high-fidelity RED
+Propylene Glycol Monopropyl Ether,CCCOCC(C)O,1569-01-3,6.826789337,1.201935192,0.5,high-fidelity RED
+Diethylene Glycol Monobutyl Ether,CCCCOCCOCCO,112-34-5,7.3913331,0.803070467,0.5,high-fidelity RED
+Dimethyl Maleate,COC(=O)/C=C\C(=O)OC,624-48-6,5.779527679,1.113805865,0.51,high-fidelity RED
+Propylene Glycol Monoethyl Ether,CCOCC(C)O,1569-02-4,6.650425287,1.037098283,0.52,high-fidelity RED
+Dipropylene Glycol Mono N-Butyl Ether,CCCCOCC(C)OCC(C)O,29911-28-2,7.134710633,1.648774046,0.52,high-fidelity RED
+"4,4,4-Trifluoro-Butan-1-Ol",OCCCC(F)(F)F,461-18-7,5.969056018,1.003307725,0.53,estimated
+Propyl Formate,CCCOC=O,110-74-7,5.774507412,1.026743931,0.53,high-fidelity RED
+Butyl Lactate,,138-22-7,7.283288247,1.138764309,0.54,high-fidelity RED
+Diethylene Glycol Monopropyl Ether,CCCOCCOCCO,6881-94-3,7.330598091,1.095589844,0.54,high-fidelity RED
+Ethyl Cyanoacrylate,C=C(C#N)C(=O)OCC,7085-85-0,6.542321189,1.279128532,0.56,high-fidelity RED
+Dimethyl Succinate,COC(=O)CCC(=O)OC,106-65-0,6.847041821,0.776905528,0.56,high-fidelity RED
+Acrolein,C=CC=O,107-02-8,5.437564252,0.949692662,0.57,high-fidelity RED
+Butyl Formate,CCCCOC=O,592-84-7,6.093473351,1.100913406,0.57,high-fidelity RED
+3-Ethoxypropan-1-Ol,CCOCCCO,111-35-3,7.049440339,0.985458207,0.58,estimated
+Diethyl Oxalate,CCOC(=O)C(=O)OCC,95-92-1,6.287803778,1.020267063,0.58,high-fidelity RED
+Ethylene Glycol Mono T-Butyl Ether,CC(C)(C)OCCO,7580-85-0,6.941205764,0.983247634,0.59,high-fidelity RED
+α-Chloro Methyl Acrylate,C=C(Cl)C(=O)OC,80-63-7,5.438291447,1.101890521,0.59,high-fidelity RED
+"2,2,4-Trimethyl-1,3-Pentanediol Monoisobutyrate (Texanol)",CC(C)C(=O)OCC(C)(C)C(O)C(C)C,25265-77-4,6.757548189,1.521892433,0.59,high-fidelity RED
+Propylene Glycol Mono-T-Butyl Ether,CC(O)COC(C)(C)C,57018-52-7,6.865254743,1.073722765,0.59,high-fidelity RED
+3-Hydroxy-5-Methyl-2-Hexanone,CC(=O)C(O)CC(C)C,163038-04-8,6.445158853,1.16183539,0.6,estimated
+2-Hydroxy-5-Methyl-3-Hexanone,CC(C)CC(=O)C(C)O,246511-74-0,6.352552272,1.083354476,0.6,estimated
+"Ethanol, 2-[2-(2-Ethoxyethoxy)Ethoxy]-",CCOCCOCCOCCO,112-50-5,7.001232741,0.864971394,0.61,estimated
+Propylene Glycol Monoisopropyl Ether,CC(O)COC(C)C,3944-36-3,6.971687773,1.102473419,0.62,high-fidelity RED
+"2,2-Dimethylpropanamide",CC(C)(C)C(N)=O,754-10-9,6.058302326,1.044745855,0.62,estimated
+Allyl Acetoacetate,C=CCOC(=O)CC(C)=O,1118-84-9,6.585058732,1.449170194,0.63,high-fidelity RED
+Dipropylene Glycol Mono N-Propyl Ether,CCCOCC(C)OCC(C)O,29911-27-1,6.921440936,1.604354798,0.63,high-fidelity RED
+"2-Propanol, 1,3-Dimethoxy-",COCC(O)COC,623-69-8,6.3492876,0.992890392,0.63,estimated
+Methyl Aceto Acetate,COC(=O)CC(C)=O,105-45-3,6.291516005,1.002244922,0.64,high-fidelity RED
+"4,5-Dimethyl-1-Hexanol",CC(C)C(C)CCCO,E14149,7.586077561,1.134228152,0.65,estimated
+Propylene Glycol Monomethyl Ether,COCC(C)O,107-98-2,6.424933008,0.922617887,0.65,high-fidelity RED
+Diethyl Malonate,CCOC(=O)CC(=O)OCC,105-53-3,6.440159975,1.129037881,0.65,high-fidelity RED
+Dimethyl Glutarate,COC(=O)CCCC(=O)OC,1119-40-0,6.937194902,1.063464352,0.65,high-fidelity RED
+"1-Butanol , 4-Methoxy-",COCCCCO,111-32-0,6.571227491,0.895380146,0.66,estimated
+Abhexone,CCC1OC(=O)C(O)=C1C,698-10-2,7.563373859,1.449452006,0.66,estimated
+"Ethyl 2-Methyl-3-Hydroxy-4,4,4-Trifluorobutyrate",CCOC(=O)C(C)C(O)C(F)(F)F,91600-33-8,5.462621519,1.253391918,0.66,estimated
+Diethylene Glycol Monoethyl Ether,CCOCCOCCO,111-90-0,7.312240887,1.086609619,0.67,high-fidelity RED
+"3,3-Dimethyl-1,2-Butanediol",CC(C)(C)C(O)CO,59562-82-2,7.242235648,1.084024454,0.67,estimated
+Heptanal Cyclic Acetal With Glycerol,CCCCCCCOCC(=O)CO,72854-42-3,6.745398305,1.242446152,0.67,estimated
+Dipropylene Glycol Monomethyl Ether,COC(C)COC(C)CO,34590-94-8,6.849622274,1.278453938,0.68,estimated
+"1-Propanol, 1-Methoxy-",CCC(O)OC,28677-93-2,6.464061335,1.092358511,0.68,estimated
+Propionic Anhydride,CCC(=O)OC(=O)CC,123-62-6,5.358847698,0.905247087,0.69,high-fidelity RED
+Allyl Amine,C=CCN,107-11-9,5.38689043,1.056525242,0.69,high-fidelity RED
+HBVE,C=COCCCCO,17832-28-9,7.260638073,1.204533865,0.69,estimated
+Butyroin,CCCC(=O)C(O)CCC,496-77-5,6.575986646,1.206351657,0.7,estimated
+Propyl Nitrite,CCCON=O,543-67-9,5.762182364,1.197621735,0.7,estimated
+"N,N-Bis(2-Hydroxyethyl)Oleamide",CCCCCCCC/C=C/CCCCCCCC(=O)N(CCO)CCO,93-83-4,7.188571073,1.406957999,0.7,estimated
+3-Oxotetradecanoic Acid Glyceride,CCCCCCCCCCCC(=O)CC(=O)OCC(O)CO,91052-73-2,8.400248202,1.388443211,0.7,estimated
+Diethylene Glycol Hexyl Ether,CCCCCCOCCOCCO,112-59-4,7.523891548,1.387958404,0.7,high-fidelity RED
+Ethyl Lactate,CCOC(=O)C(C)O,97-64-3,6.744173857,0.769052619,0.7,high-fidelity RED
+Diethyl Succinate,CCOC(=O)CCC(=O)OCC,123-25-1,7.419750827,0.798048996,0.71,high-fidelity RED
+Methyl Chloroformate,COC(=O)Cl,79-22-1,5.515420618,0.88784923,0.71,high-fidelity RED
+p-Menthane Hydroperoxide,CC1CCC(C(C)(C)OO)CC1,80-47-7,5.773887803,1.323835826,0.71,estimated
+Methyl Acetate,COC(C)=O,79-20-9,6.097193958,0.71998966,0.72,high-fidelity RED
+Meclofenoxate,CN(C)CCOC(=O)COc1ccc(Cl)cc1,51-68-3,6.674973562,2.045984913,0.72,high-fidelity RED
+3-Octanon-1-Ol,CCCCC(CO)C(C)=O,65405-68-7,7.511531294,1.1657186,0.72,estimated
+"1-Propanol, 2-(2-Ethoxypropoxy)-",CCOC(C)COC(C)CO,15764-24-6,6.841634854,1.310795427,0.72,estimated
+Diisopropyl D-Tartrate,CC(C)OC(=O)C(O)C(O)C(=O)OC(C)C,62961-64-2,7.085098667,1.078497332,0.72,estimated
+Propylene Glycol Monomethyl Ether Acetate,COCC(C)OC(C)=O,108-65-6,6.579061638,1.185148916,0.72,high-fidelity RED
+Ethyl Amine,CCN,75-04-7,5.320611756,0.830354164,0.73,high-fidelity RED
+Dipropylene Glycol Monoethyl Ether,CCOCC(C)OCC(C)O,30025-38-8,6.612045125,1.295560003,0.73,estimated
+Butyl Nitrite,CCCCON=O,544-16-1,6.22865143,1.160597095,0.73,estimated
+Tripropylene Glycol Monomethyl Ether,COCC(C)OCC(C)OCC(C)O,30373-82-1,6.370837735,1.658015064,0.73,high-fidelity RED
+Dipropylene Glycol Methyl Ether,COCCCOCCCO,112-28-7,6.718724065,1.415327664,0.73,high-fidelity RED
+Diethylene Glycol Divinyl Ether,C=COCCOCCOC=C,764-99-8,5.415702196,1.163112074,0.73,estimated
+5-Oxooctanoic Acid,CCCC(=O)CCCC(=O)O,3637-14-7,6.450536195,1.230513277,0.75,estimated
+3-Oxododecanoic Acid Glyceride,CCCCCCCC(=O)CC(=O)OCC(O)CO,91052-69-6,8.400248202,1.388443211,0.75,estimated
+Triethylene Glycol Monomethyl Ether,COCCOCCOCCO,112-35-6,6.77202418,1.116951759,0.76,high-fidelity RED
+Diethylene Glycol Monomethyl Ether,COCCOCCO,111-77-3,6.313209182,0.944416017,0.76,high-fidelity RED
+Hydroxymethyl Hexyl Ethyl Ketone,CCCCCC(CO)C(C)=O,59191-78-5,7.637162595,1.197208168,0.76,estimated
+"3-Buten-1-Ol, 3-Methyl-",C=C(C)CCO,763-32-6,6.994543928,1.11122455,0.76,estimated
+3-Pentanol,CCC(O)CC,584-02-1,6.053876274,0.921713306,0.77,estimated
+Methyl Difluoroacetate,COC(=O)C(F)F,433-53-4,6.044910896,1.084616485,0.77,estimated
+3-Hydroxy-2-Octanone,CCCCCC(O)C(C)=O,37160-77-3,6.805430048,1.152210855,0.77,estimated
+Dimethyl Adipate,COC(=O)CCCCC(=O)OC,627-93-0,7.337858809,0.792054651,0.77,high-fidelity RED
+Triacetone Alcohol,CC(C)(O)CC(=O)CC(C)(C)O,3682-91-5,6.49119615,1.082334656,0.77,estimated
+"3-Butyn-2-Ol, 2-Methyl-",C#CC(C)(C)O,115-19-5,5.630064363,1.076037623,0.77,estimated
+Propyl Carbamate,CCCOC(N)=O,627-12-3,6.601145329,1.109195297,0.77,estimated
+5-Oxodecanoic Acid,CCCCCC(=O)CCCC(=O)O,624-01-1,6.731657494,1.164228532,0.78,estimated
+Glyceryl 5-Hydroxydodecanoate,CCCCCCCC(O)CCCC(=O)OCC(O)CO,26446-32-2,8.508093484,1.38039156,0.78,estimated
+2-(2-(2-Butoxyethoxy)Ethoxy)Ethanol,CCCCOCCOCCOCCO,143-22-6,7.500793864,0.724940331,0.78,estimated
+Carbonyl Cyanide,C=C(C#N)C#N,922-64-5,5.711547584,0.991573369,0.78,high-fidelity RED
+Methacrylamide,C=C(C)C(N)=O,79-39-0,6.251730777,1.020238127,0.78,high-fidelity RED
+Thiocyanic Acid,N#CS,463-56-9,5.59452636,0.881209287,0.78,high-fidelity RED
+Isobutyric Acid,CC(C)C(=O)O,79-31-2,6.15045694,0.851765808,0.78,high-fidelity RED
+Ethyl Methacrylate,C=C(C)C(=O)OCC,97-63-2,6.350899072,1.110079033,0.78,high-fidelity RED
+Isobutyl Lactate,CC(C)COC(=O)C(C)O,585-24-0,7.291917425,0.982382239,0.79,estimated
+Methyl 2-Hydroxy-4-Methyl Valerate,COC(=O)C(O)CC(C)C,40348-72-9,6.843504097,1.169235471,0.79,estimated
+Herbal Ketone,CCCCCCC(CO)C(C)=O,67801-33-6,7.613320834,1.199835607,0.79,estimated
+3-Ethoxy Propionaldehyde,CCOCCC=O,2806-85-1,5.644887065,1.182555392,0.79,high-fidelity RED
+Methyl Propionate,CCC(=O)OC,554-12-1,5.908739873,0.750194479,0.79,high-fidelity RED
+"2,2-Dimethyl-3-Hydroxypropyl 2,2-Dimethyl-3-Hydroxypropionate",CC(C)(CO)COC(=O)C(C)(C)CO,1115-20-4,6.042821034,1.398624456,0.8,estimated
+3-Oxohexadecanoic Acid Glyceride,CCCCCCCCCCCCCC(=O)CC(=O)OCC(O)CO,91052-71-0,8.400248202,1.388443211,0.8,estimated
+Diethyl Malate,,7554-12-03 00:00:00,6.701078065,1.152657794,0.8,estimated
+"Phosphoric Acid, Bis(2-Ethylhexyl) Ester",CCCCC(CC)COP(=O)(O)OCC(CC)CCCC,298-07-7,6.953831382,1.286496495,0.8,estimated
+Dimethyl Oxalate,COC(=O)C(=O)OC,553-90-2,6.226143269,0.890125879,0.8,estimated
+3-Oxodecanoic Acid Glyceride,CCCCCCCCCC(=O)CC(=O)OCC(O)CO,91052-70-9,8.400248202,1.388443211,0.81,estimated
+4-Penten-1-Ol,C=CCCCO,821-09-0,7.362243292,1.134472058,0.81,estimated
+t-Butyl Hydroperoxide,CC(C)(C)OO,75-91-2,5.902966369,0.95031358,0.81,estimated
+Ethylene Glycol Monoisopropyl Ether,CC(C)OCCO,109-59-1,6.988805941,1.047059192,0.81,high-fidelity RED
+Ethyl Aceto Acetate (Keto),CCOC(=O)CC(C)=O,141-97-9,6.502114313,1.121468693,0.81,high-fidelity RED
+Acrylic Acid,C=CC(=O)O,79-10-7,5.666227588,0.983417463,0.82,high-fidelity RED
+2-(Diethylamino)Ethanol,CCN(CC)CCO,100-37-8,6.076320664,1.054533536,0.82,high-fidelity RED
+Propylene Glycol 2-Tert-Butyl Ether,CC(CO)OC(C)(C)C,94023-15-1,6.99133522,1.164614723,0.82,estimated
+"Propanedioic Acid, Dimethyl Ester",COC(=O)CC(=O)OC,108-59-8,6.398884035,0.878256803,0.82,estimated
+2-(2-Pentoxyethoxy)Ethanol,CCCCCOCCOCCO,18912-81-7,7.465095663,0.798440151,0.82,estimated
+2-Methoxy Propanol-1,COC(C)CO,1589-47-5,6.809446468,1.053827007,0.82,estimated
+2-Ethyl Butyric Acid,CCC(CC)C(=O)O,88-09-5,6.639886961,1.05198181,0.82,estimated
+2-Chloroallylidene Diacetate,C=C(Cl)C(OC(C)=O)OC(C)=O,5459-90-5,6.464498999,1.22070953,0.83,high-fidelity RED
+Succinaldehyde (Butanedial),O=CCCC=O,638-37-9,5.741270048,0.937943247,0.83,high-fidelity RED
+Propylene Glycol Monoethyl Ether Acetate,CCOCC(C)OC(C)=O,54839-24-6,6.73321663,1.303504421,0.83,high-fidelity RED
+3-Ethoxypropionic Acid,CCOCCC(=O)O,4324-38-3,6.150663108,1.097270204,0.83,estimated
+1-Penten-2-Ol,C=C(O)CCC,61923-56-6,5.806822838,1.097430208,0.83,estimated
+"2,2-Dimethylpropanoic Acid",CC(C)(C)C(=O)O,75-98-9,5.70359461,0.90335793,0.83,estimated
+"3,3,4,4,4-Pentafluorobutan-2-Ol",CC(O)C(F)(F)C(F)(F)F,374-40-3,5.704624866,1.090139187,0.83,estimated
+3-Ethyl-2-Hydroxy-2-Cyclopenten-1-One,CCCCC(O)C(=O)OCC,52089-55-1,6.98273384,1.130944939,0.84,estimated
+Neohexanoic Acid,CCC(C)(C)C(=O)O,595-37-9,5.998078436,1.062751005,0.84,estimated
+2-Chloroethyl Acetate,CC(=O)OCCCl,542-58-5,6.215690048,0.969984358,0.84,high-fidelity RED
+2-Pentoxyethanol,CCCCCOCCO,6196-58-3,7.465989103,0.804551392,0.84,estimated
+Ethyl 3-Hydroxyhexanoate,CCCC(O)CC(=O)OCC,2305-25-1,7.003244352,1.203124053,0.84,estimated
+Ethylene Methyl Sulfonate,CS(=O)(=O)OCCOS(C)(=O)=O,4672-49-5,5.564077183,1.187292354,0.84,high-fidelity RED
+Isopropyl Nitrite,CC(C)ON=O,541-42-4,5.796542334,1.173484954,0.84,estimated
+Polysorbate 20,CCCCCCCC/C=C/CCCCCCCC(=O)OCCOCC(OCCO)C1OC(OCCO)CC1OCCO,9005-64-5,8.623832172,2.095856291,0.84,estimated
+Grape Butyrate,CCOC(=O)CC(C)O,5405-41-4,7.278480844,1.047784889,0.85,estimated
+Propylene Glycol Monobutyrate,CCCC(=O)OCC(C)O,29592-95-8,7.85135879,1.185455556,0.85,estimated
+1-Tert-Butoxy-2-[2-(Hydroxy)Propoxy]Propane,CC(O)COC(C)COC(C)(C)C,58797-58-3,6.97085577,1.336585203,0.85,estimated
+Propyl Lactate,CCCOC(=O)C(C)O,616-09-1,7.012048895,0.963043686,0.85,estimated
+Ethyl Methyl Carbonate,CCOC(=O)OC,623-53-0,6.94410359,0.891898249,0.85,estimated
+Sec-Butyl Glycolate,CCC(C)OC(=O)CO,E13626,7.173212352,1.225177189,0.85,estimated
+s-Butyl Glycolate,,37160-61-5,7.173212352,1.225177189,0.85,estimated
+4-Methyl-1-Pentanol,CC(C)CCCO,626-89-1,7.70129958,0.918534669,0.85,estimated
+Acetoin Propylene Glycol Acetal,CC1COC(C)(C(C)O)O1,94089-23-3,7.06609692,1.384154287,0.85,estimated
+Allyl Formate,C=CCOC=O,1838-59-1,5.810258885,1.181450952,0.85,high-fidelity RED
+Pineapple Hydroxyhexanoate,CCCC(O)CC(=O)OC,21188-58-9,6.804613991,1.191050147,0.85,estimated
+Dipropylene Glycol T-Butyl Ether,CC(O)COCC(C)OC(C)(C)C,132739-31-2,7.04693599,1.365045558,0.85,estimated
+Amyl Nitrite,CCCCCON=O,463-04-7,6.191571638,1.177982622,0.86,estimated
+Isoamyl Lactate,CC(C)CCOC(=O)C(C)O,19329-89-6,7.044312908,0.993222707,0.86,estimated
+2-Hydroxyethyl Methacrylate,,868-77-9,7.190540347,1.238119018,0.86,estimated
+(+)-2-Butanol,,4221-99-2,6.678875345,0.739783866,0.86,estimated
+2-Hydroxy Ethyl Methacrylate,C=C(C)C(=O)OCCO,12676-48-1,7.190540347,1.238119018,0.86,estimated
+Diethyl Glutarate,CCOC(=O)CCCC(=O)OCC,818-38-2,7.198605189,1.244736618,0.86,high-fidelity RED
+Ethyl Cyanoacetate,CCOC(=O)CC#N,105-56-6,6.434667168,1.144839876,0.86,high-fidelity RED
+2-Heptanol,CCCCCC(C)O,543-49-7,7.380481211,1.028273835,0.86,high-fidelity RED
+4-Pentenal,C=CCCC=O,2100-17-6,5.770382538,1.17399058,0.86,high-fidelity RED
+Ethylene Glycol Monomethyl Ether Acetate,COCCOC(C)=O,110-49-6,5.993836295,0.996873119,0.86,high-fidelity RED
+Isooctyl Alcohol,,26952-21-6,7.898169901,1.128343796,0.86,high-fidelity RED
+(±)-Ethyl 3-Hydroxy-2-Methyl Butyrate,CCOC(=O)C(C)C(C)O,27372-03-8,6.646048345,1.083444202,0.87,estimated
+Ethyl 2-Hydroxy-3-Methyl Valerate,CCOC(=O)C(O)C(C)CC,24323-38-4,7.006797597,1.180576441,0.88,estimated
+Sec-Butyl Lactate,CCC(C)OC(=O)C(C)O,18449-60-0,7.093118776,1.114866932,0.88,estimated
+Isopropyl Formate,CC(C)OC=O,625-55-8,5.817924007,1.051990347,0.88,estimated
+1-Penten-3-Ol,C=CC(O)CC,616-25-1,6.425094395,1.184869926,0.88,estimated
+5-Hexen-1-Ol,C=CCCCCO,821-41-0,7.549009806,1.12175053,0.88,estimated
+2-Methyl-L-Butanol,CC[C@H](C)CO,1565-80-6,6.812909356,1.030384128,0.88,estimated
+Ethyl Nitrite,CCON=O,109-95-5,5.725539506,1.099557772,0.88,estimated
+2-Methyl-3-Buten-2-Ol,C=CC(C)(C)O,115-18-4,5.898002992,1.079776729,0.88,estimated
+Tert-Butylacetic Acid,CC(C)(C)CC(=O)O,1070-83-3,5.925550795,1.079147777,0.88,estimated
+Dibutyl Sulfate,CCCCOS(=O)(=O)OCCCC,625-22-9,5.931336216,1.133694252,0.88,estimated
+Ethylene Glycol Butyl Ether Acetate,CCCCOCCOC(C)=O,112-07-2,7.550140351,1.252136772,0.88,high-fidelity RED
+Crotonic Acid,C/C=C/C(=O)O,107-93-7,5.908234437,1.080496555,0.88,high-fidelity RED
+Propylene Oxide,CC1CO1,75-56-9,5.546433929,0.881136771,0.88,high-fidelity RED
+4-Methyl-2-Oxovaleric Acid,CC(C)CC(=O)C(=O)O,816-66-0,5.856332266,1.104362167,0.89,estimated
+Ethylene Glycol Monoisobutyl Ether,CC(C)COCCO,4439-24-1,7.450619418,1.115182651,0.89,high-fidelity RED
+3-Heptanol,CCCCC(O)CC,589-82-2,6.438249297,1.129638793,0.89,high-fidelity RED
+Vinylacetic Acid,C=CCC(=O)O,625-38-7,5.854818857,1.184510065,0.9,estimated
+Acetic Anhydride,CC(=O)OC(C)=O,108-24-7,6.070821168,0.73902442,0.9,high-fidelity RED
+Methanol Cluster,CO,67-56-1,5.748016279,0.689938192,0.9,high-fidelity RED
+Tripropylene Glycol Monomethyl Ether,COCC(C)OCC(C)OC(C)CO,25498-49-1,6.478812407,1.401579765,0.9,estimated
+2-Methyl-3-Buten-1-Ol,C=CC(C)CO,4516-90-9,6.684940194,1.170842023,0.9,estimated
+Butyl Ethylcarbamate,CCCCOC(=O)NCC,16246-07-4,6.926365506,1.231516929,0.9,estimated
+Methyl Ethyl Pyruvic Acid,CCC(C)C(=O)C(=O)O,1460-34-0,5.902510177,1.163952074,0.9,estimated
+2-Methyl Valeric Acid,CCCC(C)C(=O)O,97-61-0,6.218231628,1.087341375,0.9,estimated
+2-Methylenebutanoic Acid,C=C(CC)C(=O)O,3586-58-1,5.618324836,1.116360404,0.9,estimated
+5-Oxododecanoic Acid,CCCCCCCC(=O)CCCC(=O)O,3637-16-9,6.709537238,1.159691508,0.9,estimated
+Glyceryl 5-Hydroxydecanoate,CCCCCC(O)CCCC(=O)OCC(O)CO,26446-31-1,8.532696558,1.381116564,0.9,estimated
+Dodecanedioic Acid,O=C(O)CCCCCCCCCCC(=O)O,693-23-2,6.691589472,0.971488411,0.91,estimated
+Valine,CC(C)[C@H](N)C(=O)O,72-18-4,6.113315915,1.171184466,0.91,estimated
+3-Oxooctanoic Acid Glyceride,CCCCCC(=O)CC(=O)OCC(O)CO,91052-68-5,8.424739316,1.390546756,0.91,estimated
+"Dextro,Laevo-Valine",CC(C)C(N)C(=O)O,516-06-3,6.127294292,1.172929305,0.91,estimated
+"1,1,1-Trifluoro-Propan-2-Ol",CC(O)C(F)(F)F,374-01-6,5.336504918,0.942073288,0.91,estimated
+Ethylene Glycol Mono Ethyl Ether Acrylate,C=CC(=O)OCCOCC,106-74-1,6.15438639,1.481457387,0.91,high-fidelity RED
+Hydroxycitronellol,CC(CCO)CCCC(C)(C)O,107-74-4,7.647550831,1.299185186,0.92,estimated
+Heptanoic Acid,CCCCCCC(=O)O,111-14-8,6.625529635,0.939890184,0.92,estimated
+Ethylene Glycol Mono N-Propyl Ether,CCCOCCO,2807-30-9,7.187606477,0.936015899,0.92,high-fidelity RED
+2-Allyloxyethanol,C=CCOCCO,111-45-5,7.091100787,1.19300079,0.92,estimated
+2-Chlorobutanoic Acid,CCC(Cl)C(=O)O,4170-24-5,5.647819135,1.114610877,0.92,estimated
+3-Mercapto-3-Methyl Butanol,CC(C)(S)CCO,34300-94-2,6.620376443,1.154684455,0.92,estimated
+"2,4-Dimethyl-2,4-Pentanediol",CC(C)(O)CC(C)(C)O,24892-49-7,6.190189418,0.968821657,0.92,estimated
+Butyl Laevo-Lactate,CCCCOC(=O)C(C)O,34451-19-9,7.316081927,0.945794227,0.92,estimated
+Ethyl Pyruvate,CCOC(=O)C(C)=O,617-35-6,6.442317691,1.051348733,0.92,estimated
+"1,1,3,3-Tetramethoxypropane",COC(CC(OC)OC)OC,102-52-3,5.530210554,1.100976036,0.92,high-fidelity RED
+1-Hexanol,CCCCCCO,111-27-3,7.340856582,0.730351892,0.92,high-fidelity RED
+Acetic Acid,CC(=O)O,64-19-7,5.775730727,0.705906352,0.92,high-fidelity RED
+3-Methoxy-3-Methyl Butanol,COC(C)(C)CCO,56539-66-3,6.877721685,1.063028741,0.92,high-fidelity RED
+Methacrylaldehyde,C=C(C)C=O,78-85-3,5.980461691,0.972295059,0.92,high-fidelity RED
+Propyl Methacrylate,C=C(C)C(=O)OCCC,2210-28-8,6.440098751,1.250294334,0.92,high-fidelity RED
+Ethyl Thioglycolate,CCOC(=O)CS,623-51-8,6.47825435,1.069036408,0.93,estimated
+2-Hydroxypropyl Methacrylate,C=C(C)C(=O)OCC(C)O,923-26-2,7.375634337,1.305422148,0.93,estimated
+6-Chloro-1-Hexanol,OCCCCCCCl,2009-83-8,6.890410284,0.944377988,0.93,estimated
+3-Methyl-1-Pentanol,CCC(C)CCO,589-35-5,7.201482982,1.073571607,0.93,estimated
+2-Pentanol,CCCC(C)O,6032-29-7,6.738494319,0.759427534,0.93,high-fidelity RED
+Amyl Lactate,,6382-06-05 00:00:00,7.278121664,0.952664554,0.93,estimated
+Ethyl Chlorofluoroacetate,CCOC(=O)C(F)Cl,401-56-9,5.528131438,1.141841597,0.93,estimated
+5-Methyl-1-Hexanol,CC(C)CCCCO,627-98-5,7.982317075,0.912406069,0.93,estimated
+3-Methyl Valeric Acid,CCC(C)CC(=O)O,105-43-1,6.273638025,1.142441377,0.93,estimated
+"2,4-Dimethyl-2,3-Pentanediol",CC(C)C(O)C(C)(C)O,66225-53-4,6.34705455,1.069904871,0.93,estimated
+Butyl 3-Hydroxybutyrate,CCCCOC(=O)CC(C)O,53605-94-0,7.676545462,1.164754404,0.93,estimated
+1-Heptanol,CCCCCCCO,111-70-6,7.620981544,0.738863794,0.93,high-fidelity RED
+2-Methylbutanoic Acid,CCC(C)C(=O)O,600-07-7,6.391833155,1.06923229,0.94,estimated
+Propylene Glycol Monohexanoate,CCCCCC(=O)OCC(C)O,39556-41-7,8.426650867,1.140744184,0.94,estimated
+4-Penten-2-Ol,C=CCC(C)O,625-31-0,6.895825707,1.167741795,0.94,estimated
+Propylene Glycol Monoisobutyl Ether,CC(C)COCC(C)O,23436-19-3,6.960194435,1.173151366,0.94,high-fidelity RED
+Ethyl Fluoroacetate,CCOC(=O)CF,459-72-3,5.879685378,1.045259354,0.94,estimated
+Hexyl Lactate,CCCCCCOC(=O)C(C)O,20279-51-0,7.253206776,0.95558949,0.94,estimated
+(Z)-4-Hepten-1-Ol,CC/C=C\CCCO,6191-71-5,7.232475314,1.148134477,0.94,estimated
+Tripropylene Glycol,CC(O)COC(C)COC(C)CO,24800-44-0,7.38801367,1.303522043,0.94,estimated
+Tert-Butylformamide,CC(C)(C)NC=O,2425-74-3,5.366549564,1.129684484,0.94,estimated
+Acetyl Ethyl Carbinol,CCC(O)C(C)=O,3142-66-3,6.454780909,1.092024219,0.94,estimated
+3-Hexanol,CCCC(O)CC,623-37-0,5.932187033,1.034500957,0.94,estimated
+Monolaurin,CCCCCCCCCCCC(=O)OCC(O)CO,142-18-7,8.506295098,1.183575329,0.94,estimated
+2-Methylbutyric Acid,,116-53-0,6.391833155,1.06923229,0.94,estimated
+Acetol Acetate,CC(=O)COC(C)=O,592-20-1,6.869354112,1.025375188,0.95,estimated
+Heptanal Glyceryl Acetal,CCCCCCC1OCC(CO)O1,1708-35-6,6.481775951,1.379814502,0.95,estimated
+"2,2-Dimethyl-1-Butanol",CCC(C)(C)CO,1185-33-7,6.226039844,1.046235862,0.95,estimated
+4-Mercapto-4-Methyl-2-Pentanol,CC(O)CC(C)(C)S,31539-84-1,6.991748045,1.163564292,0.95,estimated
+"2,3-Dimethyl-1-Butanol",CC(C)C(C)CO,19550-30-2,6.852646014,1.043664065,0.95,estimated
+"3,3-Dimethyl-1-Butanol",CC(C)(C)CCO,624-95-3,6.785905616,1.044734997,0.95,estimated
+"1,12-Dodecanediol",OCCCCCCCCCCCCO,5675-51-4,7.549500588,0.717080821,0.95,estimated
+Vinyl Crotonate,C=COC(=O)C=CC,14861-06-4,6.202610331,1.402499199,0.95,high-fidelity RED
+"2,5-Dimethoxytetrahydrofuran",COC1CCC(OC)O1,696-59-3,5.399510087,1.143703866,0.95,high-fidelity RED
+1-Octanol,CCCCCCCCO,111-87-5,7.46069835,0.763209357,0.95,high-fidelity RED
+Nonyl Phenoxy Ethanol,CCCCCCCCCc1ccccc1OCCO,27986-36-3,8.509676388,2.035612058,0.95,high-fidelity RED
+Acetone,CC(C)=O,67-64-1,5.996024153,0.697913349,0.95,high-fidelity RED
+Caramel Furanone,CC1=C(O)C(=O)OC1C,28664-35-9,7.62745613,1.394146601,0.96,estimated
+4-Methyl-2-Pentenoic Acid,CC(C)/C=C/C(=O)O,10321-71-8,6.075629006,1.232493177,0.96,estimated
+Methyl T-Butylcarbamate,COC(=O)NC(C)(C)C,27701-01-5,5.981282724,1.17352726,0.96,estimated
+4-Methyl-3-Penten-1-Ol,CC(C)=CCCO,763-89-3,6.736870658,1.1595448,0.96,estimated
+(E)-4-Hexen-1-Ol,C/C=C/CCCO,928-92-7,7.577094353,1.214770299,0.96,estimated
+4-Hexen-1-Ol,CC=CCCCO,6126-50-7,7.688860058,1.202104585,0.96,estimated
+(Z)-3-Hexen-1-Ol,CCC=CCCO,544-12-7,6.35864974,1.187253988,0.96,estimated
+"1,11-Undecanediol",OCCCCCCCCCCCO,765-04-8,7.549500588,0.717080821,0.96,estimated
+Ethyl 3-Hydroxyoctanoate,CCCCCC(O)CC(=O)OCC,7367-90-0,7.620071171,1.242060369,0.96,estimated
+4-Hexen-3-One,CC/C=C/CCO,928-97-2,6.320458466,1.180456376,0.96,estimated
+3-Methoxyisopropylamine,COCC(C)N,37143-54-7,5.401729438,1.082064462,0.96,estimated
+Butyl Cyanoacetate,CCCCOC(=O)CC#N,5459-58-5,7.074347603,1.214937038,0.96,estimated
+Hexenol,CC/C=C\CCO,928-96-1,6.424424259,1.149032004,0.96,estimated
+"2,2-Dimethyl-1-Propanol (Neopentyl Alc.)",CC(C)(C)CO,75-84-3,6.050391602,0.845145669,0.96,high-fidelity RED
+Ethylene Glycol Mono N-Hexyl Ether,CCCCCCOCCO,112-25-4,7.455415972,1.269947177,0.97,high-fidelity RED
+2-Methyl-3-Pentanol,CCC(O)C(C)C,565-67-3,6.587804361,1.053465332,0.97,estimated
+"2,2-Difluoroethyl Acetate",CC(=O)OCC(F)F,1550-44-3,6.855720855,1.057211004,0.97,estimated
+3-Isopropenyl-6-Oxoheptanoic Acid,C=C(C)C(CCC(C)=O)CC(=O)O,4436-82-2,6.161720186,1.417363159,0.97,estimated
+2-Hexanol,CCCCC(C)O,626-93-7,7.094414988,0.915994621,0.97,estimated
+"3,4-Epoxy-1-Butene",C=CC1CO1,930-22-3,5.448830415,1.152429152,0.97,high-fidelity RED
+Diethylene Glycol Monoethyl Ether Acetate,CCOCCOCCOC(C)=O,112-15-2,7.061742923,1.462472339,0.97,high-fidelity RED
+2-Methyl-2-Butanol,CCC(C)(C)O,75-85-4,6.271447518,0.752971208,0.97,high-fidelity RED
+"Dextro,Laevo-Dibutyl Malate",CCCCOC(=O)CC(O)C(=O)OCCCC,6280-99-5,7.227117368,1.287448329,0.98,estimated
+2-Octanol,,123-96-6,7.357249559,1.109905144,0.98,high-fidelity RED
+2-Methyl-4-Pentenoic Acid,C=CCC(C)C(=O)O,1575-74-2,6.565417654,1.298550942,0.98,estimated
+Ethylene Glycol Monoethyl Ether Acetate,CCOCCOC(C)=O,111-15-9,6.737474719,1.150375316,0.98,high-fidelity RED
+Methyl 2-Mercaptopropionate,COC(=O)C(C)S,53907-46-3,6.628540426,1.106182435,0.98,estimated
+"3-(3-Methylbutoxy)Propane-1,2-Diol",CC(C)CCOCC(O)CO,627-92-9,7.454504847,1.207471765,0.99,estimated
+Ethyl 2-Hydroxy-2-Methyl Butyrate,CCOC(=O)C(C)(O)CC,77-70-3,6.81465388,1.174742068,0.99,estimated
+Ethyl Propylcarbamate,CCCNC(=O)OCC,623-85-8,6.246626758,1.241855811,0.99,estimated
+2-Methyl-2-Buten-1-Ol,C/C=C(\C)CO,4675-87-0,6.243537056,1.1749109,0.99,estimated
+Ethyl 3-Mercaptopropionate,,5466-06-08 00:00:00,7.051932361,1.079183294,0.99,estimated
+Prenol,CC(C)=CCO,556-82-1,6.436136883,1.122542305,0.99,estimated
+"Hexanenitrile, 6-Amino-",N#CCCCCCN,2432-74-8,6.034559475,1.298735922,0.99,estimated
+"Acetic Acid, Chloro-, Ethyl Ester",CCOC(=O)CCl,105-39-5,5.603730075,0.978208125,0.99,estimated
+Tripropylene Glycol Monoethyl Ether,CCOCC(C)OCC(C)OCC(C)O,75899-69-3,6.60478718,1.340431644,0.99,estimated
+1-Nonanol,CCCCCCCCCO,143-08-8,7.53974002,0.921251411,0.99,high-fidelity RED
+1-Decanol,CCCCCCCCCCO,112-30-1,7.481384583,1.069871104,0.99,high-fidelity RED
+1-Hexen-3-Ol,C=CC(O)CCC,4798-44-1,6.252176288,1.195538161,0.99,estimated
+Dibutyl Tartrate,CCCCOC(=O)[C@H](O)[C@@H](O)C(=O)OCCCC,87-92-3,7.348297568,1.060215042,1.0,estimated
+(E)-2-Penten-1-Ol,CC/C=C/CO,1576-96-1,6.312775121,1.152768938,1.0,estimated
+2-Penten-1-Ol,CCC=CCO,20273-24-9,6.165579633,1.158236846,1.0,estimated
+(Z)-2-Penten-1-Ol,CC/C=C\CO,1576-95-0,6.344088714,1.132778072,1.0,estimated
+Isobutyl Formate,CC(C)COC=O,542-55-2,6.329337508,1.0438354,1.0,high-fidelity RED
+Ethylidene Diacetate,CC(=O)OC(C)OC(C)=O,542-10-9,6.854807982,0.969519981,1.0,estimated
+Propionic Acid,CCC(=O)O,79-09-4,5.968973356,0.724308817,1.0,high-fidelity RED
+Thioacetic Acid,CC(=O)S,507-09-5,6.019981846,0.850319787,1.0,high-fidelity RED
+4-Methyl-1-Hexanol,CCC(C)CCCO,818-49-5,7.656535999,1.124456157,1.0,estimated
+2-(2-Methoxyethoxy)Ethyl Acetate,COCCOCCOC(C)=O,629-38-9,6.174957431,0.916903029,1.0,estimated

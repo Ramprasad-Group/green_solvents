@@ -1,0 +1,593 @@
+Solvent,SMILES,CAS,G-score prediction,G-score prediction uncertainty,RED,Source
+"1,4-Dioxane",C1COCCO1,123-91-1,4.542714104,0.742463721,0.0,high-fidelity RED
+"Phenol, 4-Nonyl-, Branched,",CC(C)CCCCCCc1ccc(O)cc1,84852-15-3,7.688190894,1.474644745,0.34,estimated
+Ibuprofen,CC(C)Cc1ccc(C(C)C(=O)O)cc1,15687-27-1,7.475572592,1.387851632,0.39,estimated
+"2,6-Di-T-Butyl-4-Hydroxymethylphenol",CC(C)(C)c1cc(CO)cc(C(C)(C)C)c1O,88-26-6,7.377308772,1.383701812,0.42,estimated
+p-Octylphenol,CCCCCCCCc1ccc(O)cc1,1806-26-4,7.204213065,1.326324104,0.42,estimated
+"3,5-Di-Tert-Butylsalicylic Acid",CC(C)(C)c1cc(C(=O)O)c(O)c(C(C)(C)C)c1,19715-19-6,6.54609113,1.596622984,0.44,estimated
+Grapefruit Pentanol,CC(CO)CC(C)c1ccccc1,92585-24-5,7.573232803,1.292961058,0.46,estimated
+α-Amyl Cinnamyl Alcohol,CCCCCC(=Cc1ccccc1)CO,101-85-9,7.766912083,1.394857488,0.46,estimated
+Patchouli Ethanol,,2226-05-03 00:00:00,7.026400484,1.643737796,0.47,estimated
+2-Methylfuran,Cc1ccco1,534-22-5,6.090104645,1.135684302,0.48,high-fidelity RED
+Triphenylsilanol,O[Si](c1ccccc1)(c1ccccc1)c1ccccc1,791-31-1,6.694646424,1.139165749,0.49,estimated
+Muguet Butanol,CC(O)C(C)Cc1ccccc1,56836-93-2,7.456466132,1.174409514,0.5,estimated
+3-Sec-Butylphenol,CCC(C)c1cccc(O)c1,3522-86-9,7.107751788,1.446535457,0.5,estimated
+"3,5-Dimethyl-2-Ethylphenol",CCc1c(C)cc(C)cc1O,62126-76-5,6.770195671,1.378521019,0.51,estimated
+Dehydrodihydroionol,CC1=C(CCC(C)O)C(C)(C)CC=C1,57069-86-0,7.915487183,1.651861181,0.51,estimated
+"2,4-Dimethyl-5-Ethylphenol",CCc1ccc(C)c(C)c1O,18441-55-9,6.580542948,1.393287044,0.51,estimated
+"3,4-Dimethyl-6-Ethylphenol",CCc1cc(C)c(C)cc1O,2219-78-5,6.791735937,1.327028985,0.51,estimated
+Muguet Propanol,CC(C)(CO)Cc1ccccc1,13351-61-6,7.094353523,1.218980305,0.52,estimated
+"Phenol, 4-Dodecyl-",CCCCCCCCCCCCc1ccc(O)cc1,104-43-8,7.204213065,1.326324104,0.52,estimated
+3-Tert-Butylphenol,CC(C)(C)c1cccc(O)c1,585-34-2,6.957861286,1.387409218,0.52,estimated
+α-Ionol,CC1=CCCC(C)(C)C1C=CC(C)O,25312-34-9,7.005662853,1.742879614,0.53,estimated
+1-Phenyl-2-Pentanol,CCCC(O)Cc1ccccc1,705-73-7,7.291945003,1.228896744,0.54,estimated
+Isobutyl Benzyl Carbinol,CC(C)CC(O)Cc1ccccc1,7779-78-4,7.4193247,1.295839238,0.54,estimated
+2-Decalinol,OC1CCC2CCCCC2C1,825-51-4,6.304287292,1.195408606,0.54,estimated
+Myrtenol,CC1(C)C2CC=C(CO)C1C2,515-00-4,6.991234379,1.602545397,0.54,estimated
+Phenyl Hexanol/Phenoxanol,CC(CCO)CCc1ccccc1,55066-48-3,8.129207584,1.295307091,0.55,estimated
+"2,3,4-Trimethylphenol",Cc1ccc(O)c(C)c1C,526-85-2,6.530575185,1.316271695,0.55,estimated
+"2,3,6-Trimethylphenol",Cc1ccc(C)c(O)c1C,2416-94-6,6.471467219,1.273618534,0.55,estimated
+"2,4,6-Trimethylphenol",Cc1cc(C)c(O)c(C)c1,527-60-6,6.66994381,1.132538765,0.55,estimated
+"2,3,5-Trimethylphenol",Cc1cc(C)c(C)c(O)c1,697-82-5,6.533315542,1.246543803,0.55,estimated
+Proscillaridin,C[C@@H]1O[C@@H](O[C@@H]2C=C3CC[C@@H]4[C@H](CCC5(C)[C@@H](c6ccc(=O)oc6)CCC45O)C3(C)CC2)[C@H](O)[C@H](O)[C@H]1O,466-06-8,8.051654649,2.513723012,0.55,estimated
+"3,4,5-Trimethylphenol",Cc1cc(O)cc(C)c1C,527-54-8,6.673577367,1.203885946,0.55,estimated
+"2,4,5-Trimethylphenol",Cc1cc(C)c(O)cc1C,496-78-6,6.473604535,1.234949073,0.55,estimated
+Citrus Propanol,CC1=CCC(C(C)CCO)CC1,15760-18-6,7.492279426,1.369796595,0.55,estimated
+3-Butylphenol,CCCCc1cccc(O)c1,4074-43-5,6.95733786,1.424187785,0.56,estimated
+Nopol,CC1(C)C2CC=C(CCO)C1C2,128-50-7,7.389027117,1.651961183,0.56,estimated
+Lily Propanol,Cc1cccc(CC(C)(C)CO)c1,103694-68-4,7.103564681,1.422958259,0.57,estimated
+(E)-Verbenol,CC1=C[C@H](O)[C@@H]2C[C@H]1C2(C)C,1820-09-3,6.702435582,1.597001358,0.58,estimated
+Verbenol,CC1=CC(O)C2CC1C2(C)C,473-67-6,6.765373101,1.567696245,0.58,estimated
+3-Propylphenol,CCCc1cccc(O)c1,621-27-2,6.886859836,1.425048712,0.58,estimated
+3-Isopropylphenol,CC(C)c1cccc(O)c1,618-45-1,6.78710644,1.287617745,0.58,estimated
+(Z)-Verbenol,CC1=C[C@@H](O)[C@@H]2C[C@H]1C2(C)C,1845-30-3,6.757946849,1.604444796,0.58,estimated
+Patchouli Indene,CC1=CC2C3CC(CC3O)C2C1C,79771-15-6,6.980027939,1.719912718,0.58,estimated
+β-Ionol,CC1=C(C=CC(C)O)C(C)(C)CCC1,22029-76-1,6.952819127,1.684205973,0.59,estimated
+Tri-N-Butyl Acetyl Citrate,CCCCOC(=O)CC(CC(=O)OCCCC)(OC(C)=O)C(=O)OCCCC,77-90-7,6.618763295,1.949077809,0.59,high-fidelity RED
+Oleyl Alcohol,CCCCCCCC=CCCCCCCCCO,143-28-2,7.593330746,1.682771179,0.59,high-fidelity RED
+p-Tert-Butylphenol,CC(C)(C)c1ccc(O)cc1,98-54-4,6.835160145,1.283692284,0.59,estimated
+Muguet Octadienol,CCC(C)(O)C=CC=C(C)C,18479-54-4,6.267710421,1.386938437,0.59,estimated
+Woody Heptene,C=C(C)C12CC(CC1CO)C(C)=C2C,110458-85-0,7.235463804,1.714835102,0.6,estimated
+(Z)-Carveol,C=C(C)[C@@H]1CC=C(C)[C@H](O)C1,1197-06-4,6.430486107,1.420898208,0.6,estimated
+Levo-Carveol,C=C(C)C1CC=C(C)C(O)C1,99-48-9,6.423065176,1.499911077,0.6,estimated
+Mayol,C=C(C)C1CC/C(C)=C/CC/C(C)=C/CC/C(C)=C/C1O,5502-75-0,6.172867284,1.634847703,0.6,estimated
+(E)-Carveol,C=C(C)[C@@H]1CC=C(C)[C@@H](O)C1,1197-07-5,6.599666825,1.418917102,0.6,estimated
+Para-Menth-1-Ene-9-Ol,CC1=CCC(C(C)CO)CC1,18479-68-0,7.17613103,1.326724637,0.6,estimated
+"2,4-Undecadien-1-Ol",CCCCCC/C=C\C=C/CO,59376-58-8,6.707353816,1.196655268,0.61,estimated
+Sucrose Octaacetate,CC(=O)OCC1OC(OC2(COC(C)=O)OC(COC(C)=O)C(OC(C)=O)C2OC(C)=O)C(OC(C)=O)C(OC(C)=O)C1OC(C)=O,126-14-7,7.274402792,2.000897825,0.61,estimated
+Cyclohexyl Propanol,CC(CO)C1CCCCC1,5442-00-2,7.215894243,1.151995546,0.61,estimated
+"2,3,4,5-Tetramethylphenol",Cc1cc(O)c(C)c(C)c1C,488-70-0,6.620758715,1.3205616,0.61,estimated
+(+)-Α-Terpineol,CC1=CC[C@H](C(C)(C)O)CC1,7785-53-7,6.2718552,1.291880725,0.61,estimated
+"2,3,4,6-Tetramethylphenol",Cc1cc(C)c(O)c(C)c1C,3238-38-8,6.55372406,1.31527218,0.61,estimated
+2-T-Butyl-4-Methyl Phenol,Cc1ccc(O)c(C(C)(C)C)c1,2409-55-4,6.581418317,1.456444477,0.61,high-fidelity RED
+"2,3,5,6-Tetramethylphenol",Cc1cc(C)c(C)c(O)c1C,527-35-5,6.368290251,1.221476672,0.61,estimated
+Rosaphen,Cc1cccc(CCCCCO)c1,25634-93-9,8.59954585,1.360479015,0.61,estimated
+α-Terpineol,,98-55-5,6.222554265,1.286549194,0.61,estimated
+Terpineol,CC1=CCC(C(C)(C)O)CC1,10482-56-1,6.222554265,1.286549194,0.61,estimated
+"(±)-1,2,5,6-Tetrahydrocuminic Acid",CC(C)C1=CCC(C(=O)O)CC1,71298-42-5,6.666820363,1.467141035,0.62,estimated
+Dimethyl Benzyl Carbinol,CC(C)(O)Cc1ccccc1,100-86-7,7.2931735,1.118271817,0.62,estimated
+Indene,C1=Cc2ccccc2C1,95-13-6,5.909308794,1.564692186,0.63,high-fidelity RED
+Acetyl Triethyl Citrate,CCOC(=O)CC(CC(=O)OCC)(OC(C)=O)C(=O)OCC,77-89-4,6.382362796,1.673398892,0.63,high-fidelity RED
+Sandal Butenol,CC1=CCC(C/C=C(\C)CO)C1(C)C,28219-60-5,7.255004853,1.709088994,0.63,estimated
+"(E+Z)-4,8-Dimethyl-3,7-Nonadien-2-Ol",CC(C)=CCC/C(C)=C/C(C)O,67845-50-5,7.215560997,1.456191952,0.63,estimated
+Lilac Pentanol,CCC(C)(O)CCc1ccccc1,10415-87-9,7.333744895,1.305328706,0.63,estimated
+Perilla Alcohol,,536-59-4,6.748449479,1.474531207,0.63,estimated
+Phenyl Amyl Alcohol,OCCCCCc1ccccc1,10521-91-2,8.444944683,1.108801902,0.63,estimated
+"(E,E)-2,4-Dodecadien-1-Ol",CCCCCCC/C=C/C=C/CO,18485-38-6,6.717340044,1.275597029,0.63,estimated
+(S)-( )-Perillyl Alcohol.,C=C(C)C1CC=C(CO)CC1,18457-55-1,6.748449479,1.474531207,0.63,estimated
+p-T-Butyl-Α-Methylhydro\Cinnamic Acid,CC(Cc1ccc(C(C)(C)C)cc1)C(=O)O,66735-04-4,7.525516767,1.489629016,0.63,estimated
+Menthadienol,C=C(CO)C1CC=C(C)CC1,3269-90-7,6.506190293,1.316211661,0.63,estimated
+Isocyclogeraniol,CC1=CC(C)C(CO)C(C)C1,68527-77-5,7.331403892,1.495204034,0.63,estimated
+α-Campholenic Alcohol,CC1=CCC(CCO)C1(C)C,1901-38-8,7.933190729,1.498181098,0.63,estimated
+Dehydrolinalool,C=CC(C)(O)C/C=C/C(=C)C,29957-43-5,6.458304133,1.475632299,0.64,estimated
+Hotrienol,C=C/C=C(\C)CC(C)(O)C=C,20053-88-7,6.057474263,1.48853088,0.64,estimated
+4-Isobutylphenol,CC(C)Cc1ccc(O)cc1,4167-74-2,7.271388124,1.318301433,0.64,estimated
+(E)-Piperitol,CC1=C[C@H](O)[C@@H](C(C)C)CC1,16721-39-4,6.998665298,1.446084369,0.64,estimated
+"2-Propanol, 1,1,1-Trichloro-2-Methyl-",CC(C)(O)C(Cl)(Cl)Cl,57-15-8,5.227784137,0.984433872,0.64,estimated
+2-Isobutylphenol,CC(C)Cc1ccccc1O,4167-75-3,7.384007781,1.327661866,0.64,estimated
+(Z)-Piperitol,CC1=C[C@H](O)[C@H](C(C)C)CC1,16721-38-3,6.909845467,1.458704246,0.64,estimated
+Piperitol,CC1=CC(O)C(C(C)C)CC1,491-04-3,6.917306045,1.464471299,0.64,estimated
+4-Sec-Butylphenol,CCC(C)c1ccc(O)cc1,99-71-8,7.037454399,1.333849653,0.65,estimated
+2-Phenyl-2-Propanol,CC(C)(O)c1ccccc1,617-94-7,7.242882619,1.03339154,0.65,estimated
+p-Tert-Amylphenol,CCC(C)(C)c1ccc(O)cc1,80-46-6,7.074200573,1.350572809,0.66,estimated
+Myrtanol,CC1(C)C2CCC(CO)C1C2,514-99-8,6.268713714,1.5267954,0.66,estimated
+2-Propylphenol,CCCc1ccccc1O,644-35-9,6.893315836,1.327585604,0.66,estimated
+Phenyl Ethyl Dimethyl Carbinol,CC(C)(O)CCc1ccccc1,103-05-9,7.312000963,1.220246205,0.66,estimated
+"2,4-Decadien-1-Ol",CCCCC/C=C/C=C/CO,18409-21-7,6.739624083,1.281179248,0.67,estimated
+1-Propylcyclopentanol,CCCC1(O)CCCC1,1604-02-0,5.921491083,1.29588583,0.67,estimated
+6-Tert-Butyl-Meta-Cresol,Cc1ccc(C(C)(C)C)c(O)c1,88-60-8,6.681294611,1.337452884,0.67,estimated
+2-Dodecen-1-Ol,CCCCCCCCCC=CCO,22104-81-0,6.547823788,1.186290209,0.67,estimated
+4-Pentylphenol,CCCCCc1ccc(O)cc1,14938-35-3,7.227030102,1.325592815,0.67,estimated
+Geranic Acid,CC(C)=CCCC(C)=CC(=O)O,459-80-3,6.495679129,1.431445066,0.67,estimated
+"2-(1,1-Dimethylethyl)-6-Methyl-Phenol",Cc1cccc(C(C)(C)C)c1O,2219-82-1,6.385522308,1.431815419,0.67,estimated
+(E)-2-Tridecen-1-Ol,CCCCCCCCCC/C=C/CO,68480-25-1,6.694052486,1.181340588,0.68,estimated
+2-Sec-Butylphenol,CCC(C)c1ccccc1O,89-72-5,7.415573043,1.311246375,0.68,estimated
+α-Isomethyl Ionol,CC(=CC1=C(C)CCCC1(C)C)C(C)O,51595-91-6,6.798027382,1.675370811,0.68,estimated
+Delta-Terpineol,C=C1CCC(C(C)(C)O)CC1,7299-42-5,6.772321283,1.357561305,0.68,estimated
+Trans-2-Methylcyclohexanol,C[C@@H]1CCCC[C@@H]1O,7443-52-9,6.30691113,1.10889602,0.68,estimated
+Dehydro Β-Linalool,C#CC(C)(O)CCC=C(C)C,29171-20-8,6.095845562,1.525638819,0.68,estimated
+α-Terpineol,CC(C)=C1CCC(C)(O)CC1,586-81-2,6.442774325,1.412259402,0.68,estimated
+Cis-2-Methylcyclohexanol,C[C@@H]1CCCC[C@H]1O,7443-70-1,6.411496188,1.15528438,0.68,estimated
+2-Methyl-4-Propylphenol,CCCc1ccc(O)c(C)c1,18441-56-0,6.863031412,1.469262348,0.68,estimated
+4-Methyl-2-Propylphenol,CCCc1cc(C)ccc1O,4074-46-8,6.809072165,1.404786858,0.68,estimated
+Chamazulene,CCc1ccc(C)c2ccc(C)c-2c1,529-05-5,6.214298655,1.451477841,0.68,estimated
+(Z)-2-Tridecen-1-Ol,CCCCCCCCCC/C=C\CO,74962-98-4,6.719085267,1.035189958,0.68,estimated
+Vetiverol,CC1=CC(O)CC(C)C2CC(=C(C)C)CC12,89-88-3,6.797113633,1.800460342,0.68,estimated
+Sandal Cyclopentane,CC1=CCC(CCC(C)CO)C1(C)C,72089-08-8,7.960016435,1.649219532,0.68,estimated
+"(E)-2,6-Dimethyl-1,5,7-Octatrien-3-Ol",C=CC(C)=CCC(O)C(=C)C,29414-56-0,6.143950619,1.523926957,0.68,estimated
+Ipsdienol,C=CC(=C)C[C@H](O)C=C(C)C,35628-00-3,6.37038568,1.523096757,0.68,estimated
+"2,4-Dimethyl-3-Cyclohexene-1-Methanol",CC1=CC(C)C(CO)CC1,67634-17-7,7.07176125,1.419473879,0.68,estimated
+Linalool,,78-70-6,6.287725723,1.471508334,0.69,estimated
+Sabinol,C=C1C(O)CC2(C(C)C)CC12,471-16-9,7.144325016,1.588727857,0.69,estimated
+2-Tert-Butylphenol,CC(C)(C)c1ccccc1O,88-18-6,6.921913575,1.274512185,0.69,estimated
+Laevo-Linalool,C=CC(C)(O)CCC=C(C)C,126-91-0,6.287725723,1.471508334,0.69,estimated
+Bisabolol,CC(C)=CCCC(C)(O)[C@H]1CC=C(C)CC1,515-69-5,6.75322801,1.620183055,0.69,estimated
+Sandalwood (Use Santalol),C/C=C/C=C/C=C/C=C/CCCCCCO,11031-45-1,7.652633092,1.373139148,0.69,estimated
+4-Phenyl-2-Butanol,CC(O)CCc1ccccc1,2344-70-9,7.799054531,1.150806703,0.69,estimated
+Isoborneol,CC1(C)C2CCC1(C)[C@H](O)C2,124-76-5,6.078166651,1.502489959,0.7,estimated
+Pinocarveol,C=C1C(O)CC2CC1C2(C)C,5947-36-4,6.88984909,1.602250671,0.7,estimated
+Herbal Norbornane,CC(O)C1C2CCC(C2)C1(C)C,66062-78-0,6.583579361,1.54295224,0.7,estimated
+Fenchyl Alcohol,CC12CCC(C1)C(C)(C)C2O,1632-73-1,5.468163212,1.519461085,0.7,estimated
+Methyl Sandal,CCC(O)/C(C)=C/C1(C)CC2C=CC1C2,67739-11-1,5.965875951,1.803421111,0.7,estimated
+Dihydro-Β-Ionol,CC1=C(CCC(C)O)C(C)(C)CCC1,3293-47-8,7.535302681,1.601315619,0.7,estimated
+Fenchyl Alcohol,,2217-02-09 00:00:00,5.656546876,1.526289107,0.7,estimated
+Isopropenylphenol,C=C(C)c1ccccc1O,4286-23-1,6.786552317,1.342486246,0.7,estimated
+β-Santalol,C=C1C2CCC(C2)C1(C)CC/C=C(/C)CO,77-42-9,7.074343704,1.87584947,0.7,estimated
+Santalol,C=C1C2CCC(C2)C1(C)CC/C=C(\C)CO,115-71-9,7.198473563,1.880554018,0.7,estimated
+Sandal Pentenol,CC1=CCC(/C=C\C(C)C(C)O)C1(C)C,67801-20-1,7.378435682,1.679041164,0.7,estimated
+Borneol,CC1(C)C2CCC1(C)C(O)C2,507-70-0,6.065834003,1.51802514,0.7,estimated
+Buccoxime,CC12CCCC(C)(CC1)C2=NO,75147-23-8,6.07257149,1.452437666,0.7,estimated
+4-Butylphenol,CCCCc1ccc(O)cc1,1638-22-8,6.9522602,1.315294357,0.7,estimated
+2-Butylphenol,,3180-09-04 00:00:00,6.963967904,1.327158942,0.7,estimated
+2-Butylphenol,,3180-09-04 00:00:00,6.963967904,1.327158942,0.7,estimated
+Methyl Β-Ionol,CCC(O)/C=C/C1=C(C)CCCC1(C)C,93840-90-5,7.453779121,1.708703191,0.7,estimated
+α-Fenchol,CC12CC[C@H](C1)C(C)(C)[C@H]2O,512-13-0,6.023568979,1.533021436,0.7,estimated
+(E)-Pinocarveol,C=C1C2CC(C[C@@H]1O)C2(C)C,1674-08-4,6.959129333,1.59270487,0.7,estimated
+"Trans-1,2-Cyclohexanediamine",N[C@@H]1CCCC[C@H]1N,1121-22-8,5.283366807,1.039440615,0.71,estimated
+"3,7-Dimethyl-6-Octenoic Acid",CC(C)=CCCC(C)CC(=O)O,502-47-6,6.446446388,1.435819812,0.71,estimated
+Agathadiol,C=C(CCO)CC[C@H]1C(=C)CC[C@H]2C(C)(CO)CCCC12C,1857-24-5,7.712208212,2.012166025,0.71,estimated
+"Cis-1,2-Cyclohexanediamine",NC1CCCCC1N,694-83-7,5.283366807,1.039440615,0.71,estimated
+Piperidine,C1CCNCC1,110-89-4,5.181103515,1.065687039,0.71,high-fidelity RED
+"3,4-Diethylphenol",CCc1ccc(O)cc1CC,875-85-4,7.210528347,1.35916458,0.72,estimated
+"(E)-Para-Mentha-2,8-Dien-1-Ol",C=C(C)[C@H]1C=CC(C)(O)CC1,7212-40-0,5.644890814,1.572151862,0.72,estimated
+2-Allylphenol,C=CCc1ccccc1O,1745-81-9,6.970531004,1.45480688,0.72,estimated
+"2,3-Diethylphenol",CCc1cccc(O)c1CC,E13961,6.993321075,1.420718028,0.72,estimated
+2-Isopropylphenol,CC(C)c1ccccc1O,88-69-7,7.07656071,1.246617565,0.72,estimated
+"2,5-Diethylphenol",CCc1ccc(CC)c(O)c1,E13960,7.153938768,1.412552845,0.72,estimated
+Cyclohexylamine,NC1CCCCC1,108-91-8,5.538230285,1.055990113,0.72,high-fidelity RED
+n-Methyl Pyrrolidine,CN1CCCC1,120-94-5,4.938174785,1.041502808,0.72,high-fidelity RED
+"2,4-Diethylphenol",CCc1ccc(O)c(CC)c1,936-89-0,7.388170214,1.426024854,0.72,estimated
+Atractylenolide Iii,C=C1CCCC2(C)CC3(O)OC(=O)C(C)=C3C[C@@H]12,73030-71-4,6.95275551,1.976787611,0.72,estimated
+"2,6-Diethylphenol",CCc1cccc(CC)c1O,1006-59-3,6.761178542,1.228392135,0.72,estimated
+"Dextro-2,8-Para-Menthadien-1-Ol",C=C(C)C1C=CC(C)(O)CC1,22771-44-4,5.943358731,1.580547597,0.72,estimated
+Butylated Hydroxyanisole,COc1ccc(O)c(C(C)(C)C)c1,25013-16-5,7.412699867,1.468341687,0.72,estimated
+4-Methyl-2-Isopropylphenol,Cc1ccc(O)c(C(C)C)c1,4427-56-9,7.105735676,1.343823439,0.73,estimated
+2-Methyl-3-Isopropylphenol,Cc1c(O)cccc1C(C)C,4371-48-6,6.920769416,1.407530201,0.73,estimated
+"2,4,6-Trimethylaniline",Cc1cc(C)c(N)c(C)c1,88-05-1,5.973418751,1.162042278,0.73,estimated
+3-Methyl-5-Isopropylphenol,,3228-03-03 00:00:00,6.96070729,1.259908846,0.73,estimated
+4-Methyl-3-Isopropylphenol,,3228-02-02 00:00:00,6.865911121,1.411495891,0.73,estimated
+2-Methyl-5-Isopropylphenol,Cc1ccc(C(C)C)cc1O,499-75-2,6.704566759,1.318829321,0.73,estimated
+3-Methyl-2-Isopropylphenol,,3228-01-01 00:00:00,6.621864119,1.408109947,0.73,estimated
+2-Undecen-1-Ol,CCCCCCCC/C=C/CO,37617-03-1,6.694052486,1.181340588,0.73,estimated
+3-Methyl-4-Isopropylphenol,,3228-02-02 00:00:00,6.865911121,1.411495891,0.73,estimated
+"2,4,5-Trimethylaniline",Cc1cc(C)c(N)cc1C,137-17-7,5.699889567,1.267801289,0.73,estimated
+2-Methyl-4-Isopropylphenol,Cc1cc(C(C)C)ccc1O,1740-97-2,6.679792562,1.323910994,0.73,estimated
+Tri-N-Butyl Citrate,CCCCOC(=O)CC(O)(CC(=O)OCCCC)C(=O)OCCCC,77-94-1,6.646330614,1.898605671,0.73,high-fidelity RED
+Tridecyl Alcohol,CCCCCCCCCCCCCO,112-70-9,7.476832346,1.153621178,0.73,high-fidelity RED
+2-Octen-4-Ol,CC=CC(O)CCCC,4798-61-2,6.99044438,1.285990491,0.74,estimated
+"3,6-Nonadien-1-Ol",CCC=CCC=CCCO,76649-25-7,6.197919462,1.308316063,0.74,estimated
+"(Z,Z)-3,6-Nonadien-1-Ol",CC/C=C\C/C=C\CCO,53046-97-2,6.306552558,1.276417007,0.74,estimated
+Bacdanol,CC/C(=C\CC1CC=C(C)C1(C)C)CO,28219-61-6,6.887683153,1.75372604,0.74,estimated
+Leather Cyclohexanol,,4621-04-09 00:00:00,6.821450273,1.164150796,0.74,estimated
+"2(1,1-Dimethylethyl)-4,6-Dimethylphenol",Cc1cc(C)c(O)c(C(C)(C)C)c1,1879-09-0,6.505743258,1.395209769,0.74,estimated
+3-Octen-2-Ol,CCCCC=CC(C)O,76649-14-4,6.746762173,1.283789839,0.74,estimated
+α-Ambrinol,,41199-19-3,6.203330198,1.705244544,0.74,estimated
+"2,6-Nonadien-1-Ol",CCC=CCCC=CCO,7786-44-9,6.226573533,1.289768686,0.74,estimated
+Cumin\Carbinol,Cc1ccc(CC(C)(C)O)cc1,20834-59-7,7.415073027,1.174030745,0.74,estimated
+"2,4-Octadien-1-Ol",CCC/C=C/C=C/CO,18409-20-6,6.458093549,1.287875582,0.74,estimated
+(E)-2-Octen-4-Ol,C/C=C/C(O)CCCC,20125-81-9,7.184974987,1.273655551,0.74,estimated
+Terpinen-4-Ol,CC1=CCC(O)(C(C)C)CC1,562-74-3,6.576504677,1.510623318,0.74,estimated
+Para-Menth-3-En-1-Ol,CC(C)C1=CCC(C)(O)CC1,586-82-3,6.774418754,1.537544328,0.74,estimated
+"(E,Z)-3,6-Nonadien-1-Ol",CC/C=C\C/C=C/CCO,56805-23-3,6.186356365,1.378035404,0.74,estimated
+"Trans-2,Cis-6-Nonadien-1-Ol",CC/C=C\CC/C=C/CO,28069-72-9,6.346382975,1.377313581,0.74,estimated
+4-Phenyl-1-Butanol,OCCCCc1ccccc1,3360-41-6,8.46885961,1.087448227,0.74,estimated
+Iodoprene,C=CC(=C)I,19221-28-4,5.638941319,1.095976765,0.74,high-fidelity RED
+Muguet Ethanol,CC(C)C1CCC(C(C)O)CC1,63767-86-2,6.966238804,1.184748438,0.75,estimated
+Ethoxyethyl Propionate,CCOCCOC(=O)CC,14272-48-1,5.919183434,1.352742436,0.75,high-fidelity RED
+Isopulegol,C=C(C)C1CCC(C)CC1O,89-79-2,6.028065861,1.388302545,0.75,estimated
+β-Bisabolol,CC(C)=CCCC(C)C1(O)CC=C(C)CC1,15352-77-9,6.913205694,1.799750358,0.75,estimated
+"2,4-Nonadien-1-Ol",CCCCC=CC=CCO,62488-56-6,6.474987848,1.307404142,0.75,estimated
+Jasmin\Cyclopentanol,CCC/C=C/CC1CCCC1O,34686-67-4,6.400293808,1.565579333,0.75,estimated
+4-Isopropylphenol,CC(C)c1ccc(O)cc1,99-89-8,6.631619732,1.076340805,0.75,estimated
+2-Butyl-1-Decanol,CCCCCCCCC(CO)CCCC,21078-81-9,7.327302692,0.988480573,0.75,estimated
+Ektapro Eep,CCOCCC(=O)OCC,763-69-9,6.805364872,1.062074381,0.75,estimated
+Dihydrocarveol,C=C(C)C1CCC(C)C(O)C1,619-01-2,5.866338088,1.465632852,0.75,estimated
+Di Butyl Fumarate,CCCCOC(=O)/C=C/C(=O)OCCCC,105-75-9,6.877605721,1.482816887,0.76,high-fidelity RED
+4-Decenoic Acid,CCCCCC=CCCC(=O)O,26303-90-2,6.501230291,1.245051627,0.76,estimated
+Geraniol,CC(C)=CCC/C(C)=C/CO,106-24-1,6.808776121,1.455812079,0.76,estimated
+"Cis-3,7-Dimethyl-2,6-Octadien-1-Ol",,106-25-2,6.808776121,1.455812079,0.76,estimated
+Cyclopentylamine,NC1CCCC1,1003-03-8,5.31567279,1.034014318,0.76,estimated
+Cyclohexanone Oxime,ON=C1CCCCC1,100-64-1,6.588008864,1.215015941,0.76,estimated
+Decatol,CC(C)C1CCC2CC(O)CCC2C1,34131-99-2,6.604959709,1.440272472,0.76,estimated
+3-Decenoic Acid,CCCCCCC=CCC(=O)O,15469-77-9,6.099481996,1.264096593,0.76,estimated
+Cyclohexyl Ethyl Alcohol,OCCC1CCCCC1,4442-79-9,6.940692047,1.124326575,0.76,estimated
+Nonyl Phenol,CCCCCCCCCc1ccc(O)cc1,104-40-5,7.497683285,1.835904136,0.76,high-fidelity RED
+Cetyl Alcohol (1-Hexadecanol),CCCCCCCCCCCCCCCCO,36653-82-4,7.476832346,1.153621178,0.76,high-fidelity RED
+2-Methyl-Dodecan-1-Ol,CCCCCCCCCCC(C)CO,22663-61-2,7.134540323,1.103359356,0.77,estimated
+p-Divinyl Benzene,C=Cc1ccc(C=C)cc1,105-06-6,6.139083951,1.194758366,0.77,high-fidelity RED
+Floral Methanol,CC1CCC(CO)C(C)C1,68480-15-9,6.404349713,1.360666717,0.77,estimated
+Dimethyl Sebacate,COC(=O)CCCCCCCCC(=O)OC,106-79-6,7.362841812,1.191472299,0.78,high-fidelity RED
+m-Ethylphenol,CCc1cccc(O)c1,620-17-7,6.942535935,1.373406116,0.78,estimated
+Undecavertol,CC/C=C(\C)C(O)CCCCC,81782-77-6,6.554043779,1.37161565,0.78,estimated
+4-Propylphenol,CCCc1ccc(O)cc1,645-56-7,6.881393349,1.318662568,0.78,estimated
+Dihydrolinalool,CCC(C)(O)CCC=C(C)C,18479-51-1,6.410259966,1.390921149,0.78,estimated
+2-Butyl-Octan-1-Ol,,3913-02-08 00:00:00,7.327302692,0.988480573,0.78,estimated
+(E)-2-Tridecenoic Acid,CCCCCCCCCC/C=C/C(=O)O,32466-55-0,6.324467493,1.234740809,0.78,estimated
+Thiophene,c1ccsc1,110-02-1,5.146165151,1.064603068,0.78,high-fidelity RED
+6-Decenoic Acid,CCC/C=C/CCCCC(=O)O,85392-04-7,6.642098353,1.307437225,0.78,estimated
+1-Tetradecanol,CCCCCCCCCCCCCCO,112-72-1,7.47179622,0.654684713,0.78,estimated
+o-Ethylphenol,CCc1ccccc1O,90-00-6,7.284689305,1.242257378,0.78,estimated
+Cedanol,CC1(C)[C@H]2CCC1(C)[C@@H](OCCO)C2,7070-15-7,6.861972905,1.620323026,0.79,estimated
+2-Pentanone Oxime,CCC/C(C)=N\O,623-40-5,6.062192133,1.209701872,0.79,estimated
+2-Methyl-1-Undecanol,CCCCCCCCCC(C)CO,10522-26-6,7.134540323,1.103359356,0.79,estimated
+Cherry Propanol,Cc1ccc(C(C)(C)O)cc1,1197-01-9,7.119835891,1.10411983,0.79,estimated
+β-Citronellol,,106-22-9,7.408669894,1.371841814,0.79,estimated
+"3-Laevo-Menthoxy-2-Methyl Propane-1,2-Diol",CC(C)[C@@H]1CC[C@H](C)C[C@H]1OCC(C)(O)CO,195863-84-4,6.634690234,1.724911322,0.79,estimated
+Vinyl Acetylene,C#CC=C,689-97-4,4.94558837,1.074099799,0.79,high-fidelity RED
+Coriander Heptenol,CC(C)=CCCC(C)O,1569-60-4,7.114219811,1.226760557,0.79,estimated
+4-Tert-Butylaniline,CC(C)(C)c1ccc(N)cc1,769-92-6,6.13447517,1.289574042,0.79,estimated
+1-Phenyl-1-Propanol,CCC(O)c1ccccc1,93-54-9,7.246386854,1.138592044,0.79,estimated
+Laevo-Citronellol,CC(C)=CCC[C@H](C)CCO,7540-51-4,7.395762112,1.36309342,0.79,estimated
+Rhodinol,,141-25-3,7.408669894,1.371841814,0.79,estimated
+1-Heptadecanol,CCCCCCCCCCCCCCCCCO,1454-85-9,7.47179622,0.654684713,0.79,estimated
+"(Z)-1,5-Octadien-3-Ol",C=CC(O)C/C=C\CC,50306-18-8,6.29337806,1.420463989,0.8,estimated
+"1,5-Octadien-3-Ol",C=CC(O)C/C=C/CC,83861-74-9,6.296340194,1.429336845,0.8,estimated
+Chlorothymol,Cc1cc(O)c(C(C)C)cc1Cl,89-68-9,6.144706412,1.444928949,0.8,estimated
+Bulnesol,CC1=C2CCC(C)C2CC(C(C)(C)O)CC1,22451-73-6,6.744162293,1.682139214,0.8,estimated
+"(E)-1,5-Octadien-3-Ol",,50306-14-4,6.296340194,1.429336845,0.8,estimated
+2-Butyl-Nonan-1-Ol,CCCCCCCC(CO)CCCC,51655-57-3,7.327302692,0.988480573,0.8,estimated
+β-Terpineol,C=C(C)C1CCC(C)(O)CC1,138-87-4,5.656625946,1.416346756,0.8,estimated
+2-Methyl-1-Tridecanol,CCCCCCCCCCCC(C)CO,32480-16-3,7.134540323,1.103359356,0.8,estimated
+Artemisyl Alcohol,C=CC(C)(C)C(O)C=C(C)C,29887-38-5,6.333483315,1.443493987,0.8,estimated
+Mono (Or Di Or Tri)-(.Alpha.-Methylbenzyl) Phenol,C=Cc1ccc(O)c(C=C)c1,61788-44-1,6.959004531,1.534204733,0.8,estimated
+Glycerol Tributyrate,CCCC(=O)OCC(COC(=O)CCC)OC(=O)CCC,60-01-5,7.027033205,1.7364754,0.8,high-fidelity RED
+(-)-Guaiol,C[C@@H]1CC[C@H](C(C)(C)O)CC2=C1CC[C@H]2C,489-86-1,6.724964686,1.583940125,0.8,estimated
+Hydrogenatedbisphenol A,CC(C)(C1CCC(O)CC1)C1CCC(O)CC1,80-04-6,6.532785256,1.197742876,0.81,estimated
+2-Methyl-6-Ethylphenol,CCc1cccc(C)c1O,1687-64-5,6.606168278,1.368623228,0.81,estimated
+4-Methyl-3-Ethylphenol,CCc1cc(O)ccc1C,6161-67-7,7.069681922,1.3977488,0.81,estimated
+Lavandulol,C=C(C)C(CO)CC=C(C)C,58461-27-1,6.813302024,1.451527342,0.81,estimated
+5-Decenoic Acid,CCCC/C=C/CCCC(=O)O,85392-03-6,6.420677136,1.266033964,0.81,estimated
+(E)-2-Decenoic Acid,,334-49-6,6.324467493,1.234740809,0.81,estimated
+4-Methyl-2-Ethylphenol,CCc1cc(C)ccc1O,3855-26-3,7.272353093,1.335352734,0.81,estimated
+2-Decenoic Acid,CCCCCCCC=CC(=O)O,3913-85-7,6.215030622,1.24116634,0.81,estimated
+Thujyl Alcohol,CC1[C@H](O)CC2(C(C)C)C[C@H]12,21653-20-3,7.089256471,1.523838342,0.81,estimated
+(-)-Lavandulol,C=C(C)[C@H](CO)CC=C(C)C,498-16-8,6.813302024,1.451527342,0.81,estimated
+2-Methyl-4-Ethylphenol,CCc1ccc(O)c(C)c1,2219-73-0,6.918610621,1.416300573,0.81,estimated
+2-Methyl-3-Ethylphenol,CCc1cccc(O)c1C,1123-73-5,7.087605383,1.391646424,0.81,estimated
+3-Methyl-6-Ethylphenol,CCc1ccc(C)cc1O,1687-61-2,7.12885756,1.327313706,0.81,estimated
+p-Isopropylbenzyl Alcohol,CC(C)c1ccc(CO)cc1,536-60-7,7.59301988,1.011744752,0.81,estimated
+3-Methyl-4-Ethylphenol,CCc1ccc(O)cc1C,1123-94-0,7.069681922,1.3977488,0.81,estimated
+2-Methyl-5-Ethylphenol,CCc1ccc(C)c(O)c1,1687-65-6,6.852986155,1.405021028,0.81,estimated
+Leafy Oxime,CCC(CC(C)CC)=NO,22457-23-4,6.223013623,1.414759949,0.81,estimated
+Azulene,c1ccc2cccc-2cc1,275-51-4,5.882186267,0.965987028,0.81,estimated
+3-Methyl-5-Ethylphenol,CCc1cc(C)cc(O)c1,698-71-5,6.980390116,1.324518733,0.81,estimated
+4-Octylbenzenamine,CCCCCCCCc1ccc(N)cc1,16245-79-7,6.502211133,1.330107598,0.81,estimated
+3-Methyl-3-Octanol,CCCCCC(C)(O)CC,5340-36-3,6.509312563,1.159631078,0.82,estimated
+Ethyl Linalool,C=CC(C)(O)CC/C=C(\C)CC,10339-55-6,5.866148871,1.538368243,0.82,estimated
+α-Dihydroterpineol,,498-81-7,5.923508405,1.208278961,0.82,estimated
+"Bis(1-Methylethyl)Ester, 1,3-Dithiolan-2-Ylidene Propanedioi",CC(C)OC(=O)C(C(=O)OC(C)C)=C1SCCS1,50512-35-1,7.056132763,1.454189928,0.82,estimated
+2-Decen-1-Ol,CCCCCCCC=CCO,22104-80-9,6.547823788,1.186290209,0.82,estimated
+"1,3-Eicosanediol",CCCCCCCCCCCCCCCCCC(O)CCO,E14694,7.87919001,1.104163853,0.82,estimated
+Deoxycholic Acid,C[C@H](CCC(=O)O)[C@H]1CC[C@H]2[C@@H]3CC[C@@H]4C[C@H](O)CCC4(C)[C@H]3C[C@H](O)C21C,83-44-3,6.822433244,2.173499203,0.82,estimated
+"4,4-Isobutylethylidendiphenol",CC(C)CC(C)(c1ccc(O)cc1)c1ccc(O)cc1,6807-17-6,7.152073154,1.403202666,0.82,estimated
+(E)-2-Decen-1-Ol,CCCCCCC/C=C/CO,18409-18-2,6.694052486,1.181340588,0.82,estimated
+Linalool Oxide,CC(C)=CCCC(C)(O)C1CO1,1365-19-1,6.778739025,1.544470894,0.82,estimated
+Chenodeoxycholic Acid,CC(CCC(=O)O)C1CCC2C3C(O)CC4CC(O)CCC4(C)C3CCC12C,80225-86-1,7.098276502,2.082651569,0.82,estimated
+(Z)-4-Decen-1-Ol,CCCCC/C=C\CCCO,57074-37-0,7.311965388,0.95282814,0.82,estimated
+(Z)-6-Nonen-1-Ol,CC/C=C\CCCCCO,35854-86-5,7.396785085,1.114727458,0.82,estimated
+1-Methylcyclopentanol,CC1(O)CCCC1,1462-03-9,5.806037402,1.17886309,0.82,estimated
+"1,2-Eicosanediol",CCCCCCCCCCCCCCCCCCC(O)CO,39825-93-9,7.445262513,1.022236937,0.82,estimated
+1(3-Methylphenyl)Ethanol,Cc1cccc(C(C)O)c1,25675-28-9,7.486112794,1.287729234,0.82,estimated
+d-Ephedrine,CN[C@H](C)[C@@H](O)c1ccccc1,321-98-2,7.087481155,1.292922377,0.82,estimated
+"N,N'-Dimethylpiperazine",CN1CCN(C)CC1,106-58-1,5.020708332,0.992713091,0.82,estimated
+Atropine,CN1[C@H]2CC[C@@H]1C[C@H](OC(=O)C(CO)c1ccccc1)C2,51-55-8,8.00867367,1.819232606,0.82,estimated
+Triethylene Glycol Monooleyl Ether,CCCCCCCC/C=C\CCCCCCCCOCCOCCOCCO,5274-66-8,7.378389351,1.915094405,0.83,high-fidelity RED
+"1,4-Eicosanediol",CCCCCCCCCCCCCCCCC(O)CCCO,E14693,8.078937868,1.074787044,0.83,estimated
+2-Nonenoic Acid,CCCCCCC=CC(=O)O,3760-11-0,6.215030622,1.24116634,0.83,estimated
+4-Methyl Nonanoic Acid,CCCCCC(C)CCC(=O)O,45019-28-1,6.972840506,1.242003148,0.83,estimated
+(Z)-5-Decen-1-Ol,CCCC/C=C\CCCCO,51652-47-2,7.419272353,0.971874827,0.83,estimated
+(E)-2-Nonenoic Acid,CCCCCC/C=C/C(=O)O,14812-03-4,6.324467493,1.234740809,0.83,estimated
+Diisobutyl Adipate,CC(C)COC(=O)CCCCC(=O)OCC(C)C,141-04-8,7.738959585,1.435874507,0.83,high-fidelity RED
+"Phenol, 4-Cyclohexyl-",Oc1ccc(C2CCCCC2)cc1,1131-60-8,7.019849418,1.369560065,0.84,estimated
+Carvomenthol,CC(C)C1CCC(C)C(O)C1,499-69-4,6.625769815,1.436088924,0.84,estimated
+α-Methyl Cinnamic Alcohol,CC(O)/C=C/c1ccccc1,1504-55-8,7.090105793,1.227394604,0.84,estimated
+1-Nonen-3-Ol,C=CC(O)CCCCCC,21964-44-3,6.748177927,1.242063228,0.84,estimated
+3-Nonenoic Acid,CCCCCC=CCC(=O)O,4124-88-3,6.121358743,1.269580409,0.84,estimated
+3-Methyl-3-Heptanol,CCCCC(C)(O)CC,5582-82-1,6.425986429,1.155747111,0.84,estimated
+γ-Eudesmol,CC1=C2C[C@H](C(C)(C)O)CCC2(C)CCC1,1209-71-8,6.435850537,1.745496383,0.84,estimated
+Dextro-Neomenthol,CC(C)[C@@H]1CC[C@@H](C)C[C@@H]1O,2216-52-6,6.484477392,1.453894005,0.84,estimated
+Menthol,CC1CCC(C(C)C)C(O)C1,1490-04-6,6.429536011,1.431055943,0.84,estimated
+3-Methyl-1-Penten-3-Ol,C=CC(C)(O)CC,918-85-4,6.128217529,1.161619817,0.84,estimated
+Mono-Menthyl Succinate,CC1CCC(C(C)C)C(OC(=O)CCC(=O)O)C1,77341-67-4,7.229839303,1.67164189,0.84,estimated
+4-Phenyl-3-Buten-2-Ol,CC(O)C=Cc1ccccc1,17488-65-2,7.139606095,1.284556293,0.84,estimated
+Menthol,,89-78-1,6.429536011,1.431055943,0.84,estimated
+"Phenol, 2-Cyclohexyl-",Oc1ccccc1C1CCCCC1,119-42-6,7.209689591,1.365705816,0.84,estimated
+Glycerol Triacetate,CC(=O)OCC(COC(C)=O)OC(C)=O,102-76-1,8.389274532,0.798322688,0.84,high-fidelity RED
+l-Menthyl Lactate,CC(C)[C@@H]1CC[C@@H](C)C[C@H]1OC(=O)[C@H](C)O,61597-98-6,7.109867912,1.652226984,0.85,estimated
+4-Methyl-4-Octanol,CCCCC(C)(O)CCC,23418-37-3,6.221972146,1.177956997,0.85,estimated
+Laevo-Menthyl Lactate,CC(O)C(=O)O[C@@H]1C[C@H](C)CC[C@H]1C(C)C,59259-38-0,7.055334828,1.585128731,0.85,estimated
+Palustric Acid,CC(C)C1=CC2=C(CC1)C1(C)CCCC(C)(C(=O)O)C1CC2,1945-53-5,6.556694361,1.930600393,0.85,estimated
+Glyceryl Monooleate,CCCCCCCC/C=C\CCCCCCCC(=O)OCC(O)CO,25496-72-4,8.51596033,1.236981067,0.85,estimated
+Tuberose Acetate,COC(=O)C=C1CCCC1,40203-73-4,6.837280389,1.310191318,0.85,estimated
+Decanoic Acid,CCCCCCCCCC(=O)O,334-48-5,6.625529635,0.939890184,0.85,estimated
+Sandal Pentanol,CC1=CCC(CCC(C)C(C)O)C1(C)C,65113-99-7,7.816160022,1.658685155,0.85,estimated
+n-Butylaniline,CCCCNc1ccccc1,1126-78-9,5.437280544,1.21587656,0.85,estimated
+Undecanoic Acid,CCCCCCCCCCC(=O)O,112-37-8,6.625529635,0.939890184,0.85,estimated
+Monoolein,CCCCCCCCC=CCCCCCCCC(=O)OCC(O)CO,111-03-5,8.524984439,1.375924057,0.85,estimated
+(Z)-2-Nonen-1-Ol,CCCCCC/C=C\CO,41453-56-9,6.719085267,1.035189958,0.85,estimated
+(Z)-3-Nonen-1-Ol,CCCCC/C=C\CCO,10340-23-5,6.757894637,1.00446054,0.85,estimated
+Silwanol,CC/C=C/C(CC)(CO)CC=C(C)C,85136-06-7,5.908568122,1.616424716,0.85,estimated
+Vetivazulene,Cc1ccc(C(C)C)cc2c(C)ccc1-2,489-84-9,5.983030262,1.314146962,0.85,estimated
+(E)-2-Nonen-1-Ol,CCCCCC/C=C/CO,31502-14-4,6.694052486,1.181340588,0.85,estimated
+Camphene Hydrate,CC1(C)C2CCC(C2)C1(C)O,465-31-6,5.794965768,1.418971954,0.85,estimated
+Anisole,COc1ccccc1,100-66-3,6.88652502,0.777185268,0.85,high-fidelity RED
+(Z)-2-Pinanol,CC1(O)CC[C@H]2C[C@@H]1C2(C)C,4948-28-1,5.910935725,1.520833959,0.85,estimated
+1-Pentadecanol,CCCCCCCCCCCCCCCO,629-76-5,7.47179622,0.654684713,0.85,estimated
+"1,2-Benzenediamine, N,N,N',N'-Tetamethyl-",CN(C)c1ccccc1N(C)C,704-01-8,6.192645993,1.04002989,0.86,estimated
+(R)-2-Phenyl Propyl Alcohol,C[C@@H](CO)c1ccccc1,19141-40-3,7.606576363,1.093598245,0.86,estimated
+2-Phenyl-1-Propanol,CC(CO)c1ccccc1,1123-85-9,7.805277535,1.069030223,0.86,estimated
+(Z)-5-Octen-1-Ol,CC/C=C\CCCCO,64275-73-6,7.419668084,1.11031202,0.86,estimated
+"1,2-Octadecanediol",CCCCCCCCCCCCCCCCC(O)CO,20294-76-2,7.445262513,1.022236937,0.86,estimated
+"3,7-Dimethyl-2-Octen-1-Ol (6,7-Dihydrogeraniol)",C/C(=C\CO)CCCC(C)C,40607-48-5,7.15500049,1.373145781,0.86,estimated
+Aminopyrine,Cc1c(N(C)C)c(=O)n(-c2ccccc2)n1C,58-15-1,6.033435521,1.59331123,0.86,estimated
+Germacrene D-4-Ol,C/C1=C/CCC(C)(O)/C=C\C(C(C)C)CC1,74841-87-5,6.603486925,1.804103807,0.86,estimated
+p-Cumylphenol,CC(C)(c1ccccc1)c1ccc(O)cc1,599-64-4,6.820501581,1.287882389,0.87,estimated
+Octenol,C=CC(O)CCCCC,3391-86-4,6.770297725,1.243025856,0.87,estimated
+2-Methyloctanoic Acid,CCCCCCC(C)C(=O)O,3004-93-1,6.649019583,1.130766861,0.87,estimated
+1-Octadecanol,CCCCCCCCCCCCCCCCCCO,112-92-5,7.47179622,0.654684713,0.87,estimated
+"2,6-Diethylaniline",CCc1cccc(CC)c1N,579-66-8,6.283605046,1.27874823,0.87,estimated
+Menthyl Methyl Lactate,CC(O)CC(=O)OC1CC(C)CCC1C(C)C,108766-16-1,7.535036266,1.653193832,0.87,estimated
+4-Phenylbutanoic Acid,O=C(O)CCCc1ccccc1,1821-12-1,7.707416625,1.248983754,0.87,estimated
+(3R)-1-Octen-3-Ol,C=C[C@H](O)CCCCC,3687-48-7,6.807538162,1.271818886,0.87,estimated
+4-Methyl Octanoic Acid,CCCCC(C)CCC(=O)O,54947-74-9,6.846532774,1.222933124,0.87,estimated
+Pentaacetyl Glucose,CC(=O)OCC1OC(OC(C)=O)C(OC(C)=O)C(OC(C)=O)C1OC(C)=O,604-68-2,7.407746036,1.570241777,0.87,estimated
+Neoabietic Acid,CC(C)=C1C=C2CC[C@H]3C(C)(C(=O)O)CCCC3(C)[C@H]2CC1,471-77-2,6.821011336,1.945106837,0.87,estimated
+Cyclohexyl Acetic Acid,O=C(O)CC1CCCCC1,5292-21-7,6.360969015,1.165638994,0.87,estimated
+3-Methyl-2-Octanol,CCCCCC(C)C(C)O,27644-49-1,6.979754909,1.129130333,0.88,estimated
+"(E,Z)-2,4,8-Trimethyl-3,7-Nonadien-2-Ol",CC(C)=CCCC(C)=CC(C)(C)O,479547-57-4,6.640791415,1.48610085,0.88,estimated
+10-Undecen-1-Ol,C=CCCCCCCCCCO,112-43-6,7.52602068,1.135602942,0.88,estimated
+"1-Hexyn-3-Ol, 3,5-Dimethyl-",C#CC(C)(O)CC(C)C,107-54-0,6.12393095,1.268800006,0.88,estimated
+Homomenthol,CC1CC(O)CC(C)(C)C1,116-02-9,6.370207519,1.426365766,0.88,estimated
+Valerianol,CC1CCC=C2CC[C@@H](C(C)(C)O)CC21C,20489-45-6,6.441730865,1.744545333,0.88,estimated
+2-(Laevo-Menthoxy) Ethanol,CC1CCC(C(C)C)C(OCCO)C1,38618-23-4,7.388417516,1.541122279,0.88,estimated
+Agarospirol,CC1=CCC[C@H](C)C12CC[C@@H](C(C)(C)O)C2,23811-08-7,6.76199683,1.763935878,0.88,estimated
+9-Decen-1-Ol,C=CCCCCCCCCO,13019-22-2,7.52602068,1.135602942,0.88,estimated
+β-Acorenol,CC1=CCC2(CC1)C(C(C)(C)O)CC[C@H]2C,28400-11-5,6.591727711,1.717123,0.88,estimated
+1-Phenyl-2-Propanol,,14898-87-4,7.574541162,1.098276821,0.88,estimated
+1-Decen-3-Ol,C=CC(O)CCCCCCC,51100-54-0,6.748177927,1.242063228,0.88,estimated
+1-Phenyl-2-Propanol,CC(O)Cc1ccccc1,698-87-3,7.574541162,1.098276821,0.88,estimated
+α-Eudesmol,CC1=CCCC2(C)CC[C@@H](C(C)(C)O)C[C@@H]12,473-16-5,6.518068545,1.802839499,0.88,estimated
+Cyclohexyl Carbinol C6h11-Ch2oh,OCC1CCCCC1,100-49-2,6.6242868,1.060911588,0.88,estimated
+Nonanoic Acid,CCCCCCCCC(=O)O,112-05-0,6.625529635,0.939890184,0.88,estimated
+Waxy Undecadienol,CC(C)=CCCC(C)=CCCC(C)CO,24048-14-4,7.422600039,1.572832982,0.88,estimated
+4-Ethyl Octanoic Acid,CCCCC(CC)CCC(=O)O,16493-80-4,7.135575015,1.119214206,0.88,estimated
+Santolina Alcohol,C=CC(C=C(C)C)C(C)(C)O,35671-15-9,6.274274041,1.442980467,0.88,estimated
+5-Decanol,CCCCCC(O)CCCC,5205-34-5,7.074761617,1.043519315,0.89,estimated
+Linoleic Acid,CCCCC/C=C\C/C=C\CCCCCCCC(=O)O,60-33-3,6.529523498,1.180042273,0.89,estimated
+Phenyl Glycol Diacetate,,6270-03-07 00:00:00,8.385334448,1.215752209,0.89,estimated
+5-Methyl-5-Nonanol,CCCCC(C)(O)CCCC,33933-78-7,6.270690289,1.082291615,0.89,estimated
+3-Methyl-3-Hexanol,CCCC(C)(O)CC,597-96-6,6.125051623,1.136077061,0.89,estimated
+Ocimenol,C=C/C(C)=C/CCC(C)(C)O,5986-38-9,5.862082659,1.464560246,0.89,estimated
+5-Methyl Hexanoic Acid,CC(C)CCCC(=O)O,628-46-6,6.872419673,1.105528687,0.89,estimated
+3-Methyl-3-Nonanol,CCCCCCC(C)(O)CC,21078-72-8,6.487234233,1.160863148,0.89,estimated
+4-Methyl-4-Nonanol,CCCCCC(C)(O)CCC,23418-38-4,6.305522224,1.181351895,0.89,estimated
+Dibenzyl Sebacate,O=C(CCCCCCCCC(=O)OCc1ccccc1)OCc1ccccc1,140-24-9,8.584513268,1.862818349,0.89,high-fidelity RED
+Phenethylamine,NCCc1ccccc1,64-04-0,6.260769057,1.195502633,0.9,estimated
+4-Methyl-4-Heptanol,CCCC(C)(O)CCC,598-01-6,5.968721163,1.063548098,0.9,estimated
+1-Undecanol,CCCCCCCCCCCO,112-42-5,7.47179622,0.654684713,0.9,estimated
+Dodecanoic Acid,CCCCCCCCCCCC(=O)O,143-07-7,6.625529635,0.939890184,0.9,estimated
+(Z)-4-Octen-1-Ol,CCC/C=C\CCCO,54393-36-1,7.101560871,1.088907806,0.9,estimated
+5-Nonanol,CCCCC(O)CCCC,623-93-8,6.90810881,0.984431953,0.9,estimated
+(E)-4-Octenoic Acid,CCC/C=C/CCC(=O)O,18776-92-6,6.302205984,1.252465141,0.9,estimated
+4-Nonanol,CCCCCC(O)CCC,5932-79-6,6.940694546,1.085833252,0.9,estimated
+3-Ethyl-3-Heptanol,CCCCC(O)(CC)CC,19780-41-7,6.325334345,1.144958284,0.9,estimated
+Nonylphenol,CCCCCCCCCc1ccccc1O,25154-52-3,7.215308783,1.33727162,0.9,estimated
+10-Undecenoic Acid,C=CCCCCCCCCC(=O)O,112-38-9,6.675353162,1.299111724,0.9,estimated
+3-Methyl-2-Heptanol,CCCCC(C)C(C)O,31367-46-1,6.853815776,1.111568446,0.9,estimated
+"2,2,6,6-Tetramethylpiperidin-4-Ol",CC1(C)CC(O)CC(C)(C)N1,2403-88-5,6.369224443,1.343815179,0.9,estimated
+2-Ethyl-1-Octanol,CCCCCCC(CC)CO,20592-10-3,7.67210562,0.920907702,0.9,estimated
+Acetoxime,CC(C)=NO,127-06-0,5.717378813,0.96712398,0.9,high-fidelity RED
+Isovaleric Acid,CC(C)CC(=O)O,503-74-2,5.917244125,0.917158887,0.9,high-fidelity RED
+"Phenol, 2,2 -Methylenebis[6-(1,1-Dimethylethyl)-4-Methyl-",Cc1cc(Cc2cc(C)cc(C(C)(C)C)c2O)c(O)c(C(C)(C)C)c1,119-47-1,6.863832058,1.484476513,0.9,estimated
+Cis-3-Methylcyclohexanol,CC1CCCC(O)C1,5454-79-5,6.643618502,1.186044009,0.9,estimated
+9-Decenoic Acid,C=CCCCCCCCC(=O)O,14436-32-9,6.675353162,1.299111724,0.9,estimated
+2-Propyl-1-Hexanol,CCCCC(CO)CCC,817-46-9,7.089951203,1.005681983,0.9,estimated
+Cis-4-Methylcyclohexanol,C[C@H]1CC[C@@H](O)CC1,7731-28-4,6.140761749,1.182193529,0.9,estimated
+Trans-3-Methylcyclohexanol,C[C@H]1CCC[C@H](O)C1,7443-55-2,6.083871248,1.267502767,0.9,estimated
+Trans-4-Methylcyclohexanol,C[C@H]1CC[C@H](O)CC1,7731-29-5,6.140761749,1.182193529,0.9,estimated
+Chloroform,ClC(Cl)Cl,67-66-3,4.696328297,0.734107124,0.9,high-fidelity RED
+4-Propylaniline,CCCc1ccc(N)cc1,2696-84-6,6.178268221,1.324612479,0.9,estimated
+"4-Chloro-3,5-Xylenol",Cc1cc(O)cc(C)c1Cl,88-04-0,5.896137625,1.275404363,0.91,estimated
+(Z)-Linalool Oxide (Pyranoid),,14009-71-3,6.260186,1.5757996,0.91,estimated
+Pentafluorophenol,Oc1c(F)c(F)c(F)c(F)c1F,771-61-9,5.715928336,1.106338265,0.91,estimated
+Santall,CC1(C)C2CCC(C3CCC(O)CC3)C1(C)C2,68877-29-2,6.497883807,1.644244683,0.91,estimated
+Alprenolol,C=CCc1ccccc1OCC(O)CNC(C)C,13655-52-2,8.028445752,1.821583315,0.91,estimated
+11-Dodecenoic Acid,C=CCCCCCCCCCC(=O)O,65423-25-8,6.675353162,1.299111724,0.91,estimated
+Linalool Oxide (Pyranoid),C=CC1(C)CCC(O)C(C)(C)O1,14049-11-7,6.090620025,1.616668807,0.91,estimated
+3-Trifluoromethylaniline,Nc1cccc(C(F)(F)F)c1,98-16-8,5.284314526,1.305221887,0.91,estimated
+"Benzenamine, 2-(Trifluoromethyl)-",Nc1ccccc1C(F)(F)F,88-17-5,4.979796,1.289259672,0.91,estimated
+4-Methyl-2-Heptanol,CCCC(C)CC(C)O,56298-90-9,6.615741544,1.123604072,0.91,estimated
+2-Octanol,,5978-70-1,7.197491801,0.939720887,0.92,estimated
+3-Methyl-1-Octanol,CCCCCC(C)CCO,38514-02-2,7.498469314,1.115390333,0.92,estimated
+6-Methyl-1-Octanol,CCC(C)CCCCCO,38514-05-5,7.913652444,1.141279917,0.92,estimated
+4-Octanol,CCCCC(O)CCC,589-62-8,6.814339592,1.066398589,0.92,estimated
+3-Methyl-3-Pentanol,CCC(C)(O)CC,77-74-7,6.228144033,0.954680688,0.92,estimated
+"4,5-Dimethyl-1-Octanol",CCCC(C)C(C)CCCO,66719-32-2,7.511065721,1.111949275,0.92,estimated
+2-Octanol,CCCCCCC(C)O,4128-31-8,7.197491801,0.939720887,0.92,estimated
+"1,20-Eicosanediol",OCCCCCCCCCCCCCCCCCCCCO,E14691,7.549500588,0.717080821,0.92,estimated
+8-Hydroxylinalool,C=CC(C)(O)CC/C=C(\C)CO,64142-78-5,6.396951803,1.567064504,0.92,estimated
+3-(Methyl Thio) Hexanol,CCCC(CCO)SC,51755-66-9,6.837802438,1.272403802,0.92,estimated
+4-Propyl Syringol,CCCc1cc(OC)c(O)c(OC)c1,6766-82-1,6.914944009,1.472022608,0.92,estimated
+2-Methyl-1-Octanol,CCCCCCC(C)CO,818-81-5,7.134540323,1.103359356,0.92,estimated
+Amphetamine,CC(N)Cc1ccccc1,300-62-9,6.469682135,1.271463827,0.92,high-fidelity RED
+Dodecanol,CCCCCCCCCCCCO,112-53-8,7.476832346,1.153621178,0.93,high-fidelity RED
+"(±)-2,3-Dihydrofarnesol",CC(C)=CCC/C(C)=C/CCC(C)CCO,51411-24-6,7.661184185,1.631162141,0.93,estimated
+Linolenic Acid,CC/C=C/C/C=C/C/C=C/CCCCCCCC(=O)O,463-40-1,6.53800445,1.473557513,0.93,estimated
+Tetradecanoic Acid,CCCCCCCCCCCCCC(=O)O,544-63-8,6.625529635,0.939890184,0.93,estimated
+Chavicol,C=CCc1ccc(O)cc1,501-92-8,6.933032084,1.4519298,0.93,estimated
+3-Ethyl-2-Heptanol,CCCCC(CC)C(C)O,19780-39-3,6.784725734,1.175811823,0.93,estimated
+1-Nonadecanol,CCCCCCCCCCCCCCCCCCCO,1454-84-8,7.47179622,0.654684713,0.93,estimated
+3-Ethyl-3-Octanol,CCCCCC(O)(CC)CC,2051-32-3,6.408870282,1.147751667,0.93,estimated
+2-Methyl Heptanoic Acid,CCCCCC(C)C(=O)O,1188-02-9,6.671513822,1.128416742,0.94,estimated
+"2,6-Dicycloehxylphenol",Oc1c(C2CCCCC2)cccc1C1CCCCC1,4821-19-6,6.966475132,1.37588433,0.94,estimated
+3-Nonanol,CCCCCCC(O)CC,624-51-1,6.533544072,1.074108802,0.94,estimated
+"2,3-Dimethyl-1-Hexanol",CCCC(C)C(C)CO,E14147,6.665837817,1.101794022,0.94,estimated
+Cedrenol,C=C1C(O)CC23CC1C(C)(C)C2CCC3C,28231-03-0,7.168497745,1.792700367,0.94,estimated
+"2,2-Dimethyl-1-Octanol",CCCCCCC(C)(C)CO,2370-14-1,6.16519102,1.16980171,0.94,estimated
+Hawthorn Ethanol,Cc1cccc(CCO)c1,1875-89-4,7.919322791,1.322880046,0.94,estimated
+2-Undecanol,CCCCCCCCCC(C)O,1653-30-1,7.197491801,0.939720887,0.94,estimated
+p-Tert-Butylcatechol,CC(C)(C)c1ccc(O)c(O)c1,98-29-3,7.031156202,1.393295203,0.94,estimated
+"Salicylic  Acid, P-Octylphenyl Ester",CCCCCCCCc1ccc(OC(=O)c2ccccc2O)cc1,2512-56-3,7.99910865,1.697619149,0.94,estimated
+2-Nonanol,CCCCCCCC(C)O,628-99-9,7.197491801,0.939720887,0.94,estimated
+Dihydroabietyl Alcohol (Technical Mix),CC(C)C1C=C2CCC3C(C)(CO)CCCC3(C)C2CC1,26266-77-3,7.281926303,1.939089339,0.94,estimated
+2-Ethyl-1-Heptanol,CCCCCC(CC)CO,817-60-7,7.695435526,0.910107045,0.94,estimated
+4-Decanol,CCCCCCC(O)CCC,2051-31-2,6.918352359,1.085432494,0.94,estimated
+Glyceryl Monostearate,CCCCCCCCCCCCCCCCCC(=O)OCC(O)CO,123-94-4,8.506295098,1.183575329,0.94,estimated
+Oxalylchloride,O=C(Cl)C(=O)Cl,79-37-8,5.459831372,0.867776862,0.94,high-fidelity RED
+Glucose Pentaacetate,CC(=O)OC[C@@H](OC(C)=O)[C@@H](OC(C)=O)[C@H](OC(C)=O)[C@H](C=O)OC(C)=O,3891-59-6,7.625480756,1.515821562,0.95,estimated
+3-Octanol,CCCCCC(O)CC,589-98-0,6.555463396,1.074475632,0.95,estimated
+Floral Pyranol,CC(C)CC1CC(C)(O)CCO1,63500-71-0,5.879573681,1.561265281,0.95,estimated
+"(3Alpha,5Alpha)-Androst-16-En-3-Ol",CC12C=CC[C@H]1[C@@H]1CC[C@H]3C[C@H](O)CCC3(C)[C@H]1CC2,1153-51-1,5.514962184,1.999248495,0.95,estimated
+1-Phenylethyl Amine,CC(N)c1ccccc1,98-84-0,6.332739727,1.076226273,0.95,estimated
+(Z)-3-Octen-1-Ol,CCCC/C=C\CCO,20125-84-2,6.676931894,1.066197906,0.95,estimated
+Nerolidol,C=CC(C)(O)CCC=C(C)CCC=C(C)C,7212-44-4,6.647621379,1.674800915,0.95,estimated
+(Z)-Nerolidol,C=CC(C)(O)CC/C=C(/C)CCC=C(C)C,3790-78-1,6.47264561,1.697323669,0.95,estimated
+Tridecanoic Acid,CCCCCCCCCCCCC(=O)O,638-53-9,6.625529635,0.939890184,0.95,estimated
+Roasted Butanol,CC(O)C(C)SC(C)C(C)S,54957-02-7,6.441650154,1.360265429,0.95,estimated
+(E)-Nerolidol,C=CC(C)(O)CC/C=C(\C)CCC=C(C)C,40716-66-3,6.549082029,1.711865969,0.95,estimated
+1-Eicosanol,CCCCCCCCCCCCCCCCCCCCO,629-96-9,7.47179622,0.654684713,0.95,estimated
+(+)-Nerolidol,,142-50-7,6.47264561,1.697323669,0.95,estimated
+Geosmin,CC1CCCC2(C)CCCCC12O,23333-91-7,6.039420572,1.499199419,0.95,estimated
+Hexamethylenediamine,NCCCCCCN,124-09-4,5.402294748,1.046697079,0.95,estimated
+Geosmin,C[C@@H]1CCCC2(C)CCCCC12O,19700-21-1,5.763651743,1.509270345,0.95,estimated
+Triethylenediamine,C1CN2CCN1CC2,280-57-9,4.830964858,0.980814403,0.95,estimated
+p-Tert-Octylphenol,CC(C)(C)CC(C)(C)c1ccc(O)cc1,140-66-9,6.912283742,1.450177611,0.95,estimated
+1-Methyl Cyclohexanol,CC1(O)CCCCC1,590-67-0,5.906341495,1.187870045,0.95,high-fidelity RED
+"2,6-Diisopropylphenol",CC(C)c1cccc(C(C)C)c1O,2078-54-8,6.93154902,1.254530882,0.95,estimated
+"3,4-Dimethyl-2-Hexanol",CCC(C)C(C)C(C)O,19550-05-1,6.368837294,1.162132885,0.96,estimated
+(±)-Α-Melonol,C=C(C)CCCC(C)CO,36806-46-9,7.292961961,1.369240356,0.96,estimated
+Dehydromenthofurolactone,,75640-26-5,6.766602115,1.593387702,0.96,estimated
+o-Ethylaniline,CCc1ccccc1N,578-54-1,6.67906795,1.226416458,0.96,estimated
+Felodipine,CCOC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1cccc(Cl)c1Cl,72509-76-3,6.230065944,1.810097234,0.96,estimated
+(E)-2-Octenoic Acid,CCCCC/C=C/C(=O)O,1871-67-6,6.346608149,1.240438449,0.96,estimated
+2-Propyl-1-Pentanol,CCCC(CO)CCC,58175-57-8,6.740978583,0.998687321,0.96,estimated
+3-Hepten-1-Ol,CCCC=CCCO,10606-47-0,6.347887189,1.149451345,0.96,estimated
+3-Octenoic Acid,CCCCC=CCC(=O)O,1577-19-1,6.040600806,1.289609499,0.96,estimated
+Menthoxypropane Diol,CC1CCC(C(C)C)C(OCC(O)CO)C1,87061-04-9,7.57426517,1.626836241,0.96,estimated
+"(E,E)-Farnesol",CC(C)=CCC/C(C)=C/CC/C(C)=C/CO,106-28-5,6.793836536,1.534196556,0.96,estimated
+Linalool Oxide (Furanoid),C=CC1(C)CCC(C(C)(C)O)O1,60047-17-8,6.160362781,1.615732596,0.96,estimated
+5-Methyl-2-Heptanol,CCC(C)CCC(C)O,54630-50-1,6.744616112,1.10050853,0.96,estimated
+"o-Toluidine, 5-Isopropyl-",Cc1ccc(C(C)C)cc1N,2051-53-8,5.986481714,1.351658674,0.96,estimated
+Flurbiprofen,CC(C(=O)O)c1ccc(-c2ccccc2)c(F)c1,5104-49-4,6.997826224,1.577094772,0.96,estimated
+(Z)-Linalool Oxide (Furanoid),C=CC1(C)CC[C@H](C(C)(C)O)O1,5989-33-3,6.043399904,1.601078537,0.96,estimated
+5-Methyl-4-Octanol,CCCC(C)C(O)CCC,59734-23-5,6.443893576,1.118694463,0.96,estimated
+Morpholine,C1COCCN1,110-91-8,4.730345328,1.072616773,0.96,high-fidelity RED
+Diphenylacetic Acid,O=C(O)C(c1ccccc1)c1ccccc1,117-34-0,7.15021469,1.136595183,0.96,estimated
+(E)-3-Octenoic Acid,CCCC/C=C/CC(=O)O,5163-67-7,6.040600806,1.289609499,0.96,estimated
+Widdrol,CC1(O)CC=C2C(C)(C)CCCC2(C)CC1,6892-80-4,6.243987327,1.701567865,0.96,estimated
+3-Ethyl-3-Hexanol,CCCC(O)(CC)CC,597-76-2,5.743668556,1.087526389,0.96,estimated
+Farnesol,CC(C)=CCCC(C)=CCCC(C)=CCO,4602-84-0,6.838170883,1.433576758,0.96,estimated
+Tonka Furanone,CC1=C2CCC(C)C=C2OC1=O,80417-97-6,6.766602115,1.593387702,0.96,estimated
+"3,7-Dimethyl-1-Octanol",CC(C)CCCC(C)CCO,106-21-8,7.46886224,1.159121053,0.96,estimated
+Furan,c1ccoc1,110-00-9,5.170191799,1.046232548,0.96,high-fidelity RED
+Ethylene Dibromide,,106-93-4,5.2318676,0.882960815,0.96,high-fidelity RED
+(E)-Linalool Oxide (Furanoid),C=CC1(C)CC[C@@H](C(C)(C)O)O1,34995-77-2,6.162943216,1.604896801,0.96,estimated
+Jasmin Acetate,CCCCCCC(O)CCOC(C)=O,1322-17-4,7.943700354,1.120483317,0.97,estimated
+5-Methyl-1-Heptanol,CCC(C)CCCCO,7212-53-5,7.937064126,1.119830462,0.97,estimated
+(E)-2-Octen-1-Ol,CCCCC/C=C/CO,18409-17-1,6.716343705,1.18740882,0.97,estimated
+"Vanillin 1,2-Butylene Glycol Acetal (Erythro And Threo)",COc1cc(C2OC(C)C(C)O2)ccc1O,63253-24-7,7.504417684,1.69709945,0.97,estimated
+3-Methyl-2-Hexanol,CCCC(C)C(C)O,2313-65-7,6.460902493,1.066148967,0.97,estimated
+"(E)-2,4-Dimethyl-2-Pentenoic Acid",C/C(=C\C(C)C)C(=O)[O-],21016-46-6,6.380181034,1.283953148,0.97,estimated
+Isononyl Alcohol,CC(C)CCCCCCO,27458-94-2,7.958839567,0.93845162,0.97,estimated
+Dihydroeugenol,CCCc1ccc(O)c(OC)c1,2785-87-7,7.247650354,1.541142908,0.97,estimated
+"N,N'-Dimethylaniline",CN(C)c1ccccc1,121-69-7,5.825149777,0.777851101,0.97,estimated
+3-Ethyl-3-Pentanol,CCC(O)(CC)CC,597-49-9,5.894839502,0.957166173,0.97,estimated
+2-Methyl-2-Heptanol,CCCCCC(C)(C)O,625-25-2,6.38427347,1.05638372,0.97,estimated
+"2,4-Dimethyl-2-Pentenoic Acid",CC(=CC(C)C)C(=O)O,66634-97-7,5.559893281,1.220064231,0.97,estimated
+7-Methyl-1-Octanol,,2430-22-0,7.958839567,0.93845162,0.97,estimated
+3-Phenyl-1-Propanol,OCCCc1ccccc1,122-97-4,8.280996835,1.085975509,0.97,estimated
+Ethyl Phenyl Lactate,CCOC(=O)C(O)Cc1ccccc1,NF001,7.511174679,1.245483316,0.97,estimated
+2-Octen-1-Ol,CCCCCC=CCO,22104-78-5,6.569954317,1.192240728,0.97,estimated
+Leather Propionate,CCOC(=O)CC(O)c1ccccc1,5764-85-2,7.741688069,1.258014845,0.97,estimated
+"1-Acetoxy-1,3-Butadiene",C=CC=COC(C)=O,1515-76-0,6.274244128,1.343421893,0.97,high-fidelity RED
+n-Butyl Amine,CCCCN,109-73-9,5.721948323,0.932057733,0.97,high-fidelity RED
+3-Methyl-2-Ethyl-1-Hexanol,CCCC(C)C(CC)CO,66794-04-5,6.710588011,1.23778511,0.97,estimated
+2-Methyl-Isoborneol,CC1(O)CC2CCC1(C)C2(C)C,2371-42-8,5.830595143,1.532775209,0.97,estimated
+Diethylene Glycol Butyl Ether Acetate,CCCCOCCOCCOC(C)=O,124-17-4,7.299252177,1.421929783,0.97,high-fidelity RED
+2-Methylthiophene,Cc1cccs1,554-14-3,6.060111596,1.249653618,0.97,estimated
+Abietic Acid,CC(C)C1=CC2=CCC3C(C)(C(=O)O)CCCC3(C)C2CC1,514-10-3,6.501404453,1.992467316,0.97,estimated
+3-Methylthiophene,Cc1ccsc1,616-44-4,6.310185337,1.243318407,0.97,estimated
+4-Isopropylaniline,CC(C)c1ccc(N)cc1,99-88-7,5.983724389,1.036216705,0.97,estimated
+Caryophyllene Alcohol,CC1(C)CC2C3CCCC(C)(C3O)C2C1,56747-96-7,6.696057108,1.644961489,0.98,estimated
+Diallyl Maleate,C=CCOC(=O)/C=C\C(=O)OCC=C,999-21-3,6.520577681,1.351440968,0.98,estimated
+"2,6-Dimethyl-1-Octanol",CCC(C)CCCC(C)CO,62417-08-7,7.099627501,1.230383147,0.98,estimated
+2-Methyl-2-Octanol,CCCCCCC(C)(C)O,628-44-4,6.362299555,1.057764492,0.98,estimated
+"4,6-Dimethyl-2-Heptanol",CC(C)CC(C)CC(C)O,51079-52-8,6.780672488,1.169202534,0.98,estimated
+"1,3,5,7-Cyclooctatetraene",C1=C/C=C\C=C/C=C1,629-20-9,4.86483252,1.071667416,0.98,estimated
+4-Methyl-1-Octanol,CCCCC(C)CCCO,38514-03-3,7.572045282,1.068837525,0.98,estimated
+3-Ethylthiophene,CCc1ccsc1,1795-01-3,6.330769894,1.379953619,0.98,estimated
+"4,6-Dimethyl-1-Octanol",CCC(C)CC(C)CCCO,66719-33-3,7.686814829,1.275443472,0.98,estimated
+(S)-Rhodinol,C=C(C)CCC[C@H](C)CCO,6812-78-8,7.62066516,1.376031611,0.98,estimated
+2-Ethylthiophene,CCc1cccs1,872-55-9,6.374819129,1.311483448,0.98,estimated
+(Z)-Sabinene Hydrate,CC(C)C12CCC(C)(O)C1C2,15537-55-0,6.135733901,1.535985143,0.98,estimated
+Methylbenzeneacetic Acid,CC(C(=O)O)c1ccccc1,492-37-5,7.392532864,1.110928445,0.98,estimated
+"2,4-Dimethyl-1-Hexanol",CCC(C)CC(C)CO,3965-59-1,6.874722521,1.18914793,0.98,estimated
+3-Decanol,CCCCCCCC(O)CC,1565-81-7,6.533544072,1.074108802,0.98,estimated
+(E)-Sabinene Hydrate,CC(C)C12CCC(C)(O)[C@@H]1C2,17699-16-0,6.116206007,1.531040552,0.98,estimated
+Isodecanol,CC(C)CCCCCCCO,68526-85-2,7.958839567,0.93845162,0.99,estimated
+"4-Allyl-2,6-Dimethoxyphenol",C=CCc1cc(OC)c(O)c(OC)c1,6627-88-9,7.028744688,1.588545165,0.99,estimated
+α-Ethoxy-Ortho-Cresol,CCOCc1ccccc1O,20920-83-6,6.823992329,1.35195176,0.99,estimated
+1-Hepten-3-Ol,C=CC(O)CCCC,4938-52-7,6.644209335,1.223062089,0.99,estimated
+"Phenol, 4-(1-Phenylethyl)-",CC(c1ccccc1)c1ccc(O)cc1,1988-89-2,6.768178045,1.266163204,0.99,estimated
+4-Heptanol,CCCC(O)CCC,589-55-9,6.411752674,0.958566653,0.99,estimated
+o-Cresol,Cc1ccccc1O,95-48-7,6.706870813,1.173002866,0.99,estimated
+4-Methyl-1-Heptanol,CCCC(C)CCCO,817-91-4,7.435814274,1.118082273,0.99,estimated
+n-Allylaniline,C=CCNc1ccccc1,589-09-3,5.915458275,1.385202336,0.99,estimated
+4-Methyl-3-Heptanol,CCCC(C)C(O)CC,14979-39-6,6.500882961,1.146402184,0.99,estimated
+Sandal Cyclopropane,CC1(CO)C[C@@H]1C[C@@H]1C[C@H]2CC2(C)C1(C)C,198404-98-7,6.665947864,1.739263314,0.99,estimated
+Di-(2-Ethylhexyl)Azelate,CCCCC(CC)COC(=O)CCCCCCCC(=O)OCC(CC)CCCC,103-24-2,7.905784946,1.807689023,0.99,high-fidelity RED
+Methyl Sorbate,C/C=C/C=C/C(=O)OC,689-89-4,5.817302648,1.329797006,0.99,estimated
+2-Methyl-4-Octanol,CCCCC(O)CC(C)C,40575-41-5,6.833556523,1.167814481,0.99,estimated
+Hexylamine,CCCCCCN,111-26-2,5.327744753,1.004173508,0.99,estimated
+Methyl Sorbate,CC=CC=CC(=O)OC,1515-80-6,6.033055397,1.3345605,0.99,estimated
+"3,4-Dimethyl-1-Hexanol",CCC(C)C(C)CCO,E14153,7.165062947,1.132597507,0.99,estimated
+Ethylene Glycol Diacetate,CC(=O)OCCOC(C)=O,111-55-7,6.953771352,0.951462495,0.99,high-fidelity RED
+Isodecanol   (8-Methyl-1-Nonanol),,55505-26-5,7.958839567,0.93845162,0.99,estimated
+3-Methyl-4-Heptanol,CCCC(O)C(C)CC,1838-73-9,6.46369144,1.149525367,0.99,estimated
+Undecan-3-Ol,,6929-08-04 00:00:00,6.533544072,1.074108802,0.99,estimated
+3-Ethyl-1-Heptanol,CCCCC(CC)CCO,3525-25-5,7.700483299,0.923729702,0.99,estimated
+"2,3-Xylenol",Cc1cccc(O)c1C,526-75-0,6.202787135,1.301811037,1.0,estimated
+"2,5-Xylenol",Cc1ccc(C)c(O)c1,95-87-4,6.689479037,1.249685588,1.0,estimated
+Sorbyl Acetate,CC=CC=CCOC(C)=O,1516-17-2,6.858279184,1.366855636,1.0,estimated
+"2,2,3-Trimethyl-3-Hexanol",CCCC(C)(O)C(C)(C)C,5340-41-0,5.909916155,1.160692286,1.0,estimated
+Lauryl Lactate,CCCCCCCCCCCCOC(=O)C(C)O,6283-92-7,7.253206776,0.95558949,1.0,estimated
+Cadaverine,NCCCCCN,462-94-2,5.402294748,1.046697079,1.0,estimated
+"(E)-Para-Menthane-3,8-Diol",C[C@@H]1CC[C@@H](C(C)(C)O)[C@H](O)C1,3564-98-5,6.299048568,1.45868512,1.0,estimated
+"2,4-Xylenol",Cc1ccc(O)c(C)c1,105-67-9,6.664595764,1.256141129,1.0,estimated
+"3,5-Xylenol",Cc1cc(C)cc(O)c1,108-68-9,6.915643853,1.025661974,1.0,estimated
+Cyclopropylamine,NC1CC1,765-30-0,5.218360126,0.991570112,1.0,estimated
+Mepafynol,C#CC(C)(O)CC,77-75-8,5.975739858,1.200824792,1.0,estimated
+Methyl Phenyl Acetate,COC(=O)Cc1ccccc1,101-41-7,7.490307002,1.108417774,1.0,estimated
+"2,3-Dimethylthiophene",Cc1ccsc1C,632-16-6,5.82010427,1.293818978,1.0,estimated
+"4-Methyl-5,6-Dihydro-2H-Pyran",CC1=CCOCC1,16302-35-5,5.511021256,1.278567573,1.0,estimated
+"1-Methylcyclopenta-1,3-Diene",CC1=CC=CC1,96-39-9,5.887381651,1.24479221,1.0,estimated
+2-(Dibutylamino)Ethanol,CCCCN(CCO)CCCC,102-81-8,6.603101888,1.145250172,1.0,estimated
+"Hexanoic Acid, 2-Ethyl-",CCCCC(CC)C(=O)O,149-57-5,6.907745796,1.166340636,1.0,estimated
+3-Ethyl-1-Hexanol,CCCC(CC)CCO,41065-95-6,7.260026793,1.047498074,1.0,estimated
+"2,5-Dimethylthiophene",Cc1ccc(C)s1,638-02-8,5.932569631,1.12043796,1.0,estimated
+"2,4-Dimethylthiophene",Cc1csc(C)c1,638-00-6,6.137046634,1.26106839,1.0,estimated
+Geranium Cyclohexane,CC1CCC(C(C)(C)O)C(O)C1,50373-36-9,6.207722322,1.437339622,1.0,estimated
+"2,3-Dimethyl-2-Heptanol",CCCCC(C)C(C)(C)O,1331-39-1,6.658092427,1.165807612,1.0,estimated
+Octanoic Acid,CCCCCCCC(=O)O,124-07-2,6.70251282,1.174010054,1.0,high-fidelity RED
+"3,4-Dimethylthiophene",Cc1cscc1C,632-15-5,5.877679029,1.137918288,1.0,estimated
+2-Dodecanol,CCCCCCCCCCC(C)O,10203-28-8,7.197491801,0.939720887,1.0,estimated
