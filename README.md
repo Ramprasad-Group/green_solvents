@@ -11,7 +11,7 @@ This repository contains the model and data files for predicting solvent sustain
    - The model relies on `model.pkl` and `model_scaler.pkl`.  
    - It is trained using **Morgan fingerprints** for solvent representation.
 3. **CandidateSets**: A folder containing greener replacements for the target undesirable solvent, ranked based on Hansen Solubility Parameter based Relative Energy Difference (RED) along with ML predicted G-Scores. A lower RED value indicates greater similarity to the target solvent, and a higher G-Score indicates a more sustainable solvent.
-   - The subfolders classify the solvents (Alcohols, Aromatics, etc.), and each subfolder contains files named after the CAS number of the solvent. Each CSV file starts with the target red solvent, followed by greener replacement solvents ranked based on RED and ML predicted G-Score.
+   - Each alternative is labeled as “high-fidelity RED” (based on experimental HSPs) or “low-fidelity RED” (based on estimated HSPs), serving as an indicator of HSP-derived confidence and to caution against potential inaccuracies associated with lower-fidelity data.
 4. **Predictions**: A folder containing machine learning-predicted Greenness Scores (G-Scores) for two solvent pools: a 10,000-compound candidate pool and a 1,200-compound candidate pool.
 
 ## Usage  
