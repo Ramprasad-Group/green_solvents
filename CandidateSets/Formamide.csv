@@ -1,4 +1,0 @@
-Solvent,SMILES,CAS,G-score prediction,G-score prediction uncertainty,RED,Source
-Formamide,NC=O,75-12-7,5.472431571,0.74571549,0.0,high-fidelity RED
-Glycerol Carbonate,O=C1OCC(CO)O1,931-40-8,8.497640846,1.047783231,0.56,high-fidelity RED
-Tetraglycine,NCC(=O)NCC(=O)NCC(=O)NCC(=O)O,637-84-3,6.048544453,1.443072711,0.95,low-fidelity RED
