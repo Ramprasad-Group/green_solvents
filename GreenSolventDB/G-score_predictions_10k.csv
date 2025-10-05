@@ -1,4 +1,4 @@
-ID,Solvents,CAS,smiles1,target_GSK_G_Score: prediction,target_GSK_G_Score: uncertainty,Source
+ID,Solvents,CAS,smiles1,G-score prediction,G-score uncertainty,Source
 0,Bromine,7726-95-6,[Br]Br,5.045,0.6277,high-fidelity RED dataset
 1,sec-Butyl Isocyanide,14069-89-7,[C-]#[N+]C(C)CC,5.804,0.951,low-fidelity RED dataset
 2,Phenyl Isocyanide,931-54-4,[C-]#[N+]C1=CC=CC=C1,5.369,0.8563,low-fidelity RED dataset
@@ -10189,3 +10189,4 @@ ID,Solvents,CAS,smiles1,target_GSK_G_Score: prediction,target_GSK_G_Score: uncer
 10187,Dimercaptoethyl Ether,2/9/50 0:00,SCCOCCS,5.995,0.8513,low-fidelity RED dataset
 
 10188,Dihydrogen Disulfide,13465-07-1,SS,5.045,0.6277,high-fidelity RED dataset
+
