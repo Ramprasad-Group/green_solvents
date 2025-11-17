@@ -11,4 +11,4 @@ This repository contains the model and data files for predicting solvent sustain
    - Each alternative is labeled as “high-fidelity RED” (based on validated HSP dataset) or “low-fidelity RED” (based on estimated HSP dataset), serving as an indicator of HSP-derived confidence and to caution against potential inaccuracies associated with lower-fidelity data.
 4. **GreenSolventDB**: A folder containing machine learning-predicted Greenness Scores (G-scores).
 
-Please cite: Datta, R., Nistane, J., Sose, A., Sahu, H., & Ramprasad, R. Machine Learning for Green Solvents: Assessment, Selection and Substitution. Advanced Science, e16851. https://doi.org/10.1002/advs.202516851
+Please cite: Datta, R., Nistane, J., Sose, A., Sahu, H., & Ramprasad, R. Machine Learning for Green Solvents: Assessment, Selection and Substitution. Advanced Science, e16851 (2025). https://doi.org/10.1002/advs.202516851
