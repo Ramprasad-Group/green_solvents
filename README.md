@@ -12,3 +12,6 @@ This repository contains the model and data files for predicting solvent sustain
 4. **GreenSolventDB**: A folder containing machine learning-predicted Greenness Scores (G-scores).
 
 Please cite: Datta, R., Nistane, J., Sose, A., Sahu, H., & Ramprasad, R. Machine Learning for Green Solvents: Assessment, Selection and Substitution. Advanced Science, e16851 (2025). https://doi.org/10.1002/advs.202516851
+
+## Source Code Access
+All recipients must adhere to the terms and conditions outlined in the GTRC Academic Research Use License.
